@@ -1,0 +1,46 @@
+{
+  "when": "2026-12-31T13:52:04.062Z",
+  "playwright": "~\\.claude\\skills\\teardown\\node_modules\\playwright-core",
+  "browser": "~\\AppData\\Local\\ms-playwright\\chromium-1248\\chrome-win64\\chrome.exe",
+  "runs": [
+    {
+      "url": "file://.../index.html",
+      "documentRequests": [
+        "document"
+      ],
+      "requestsAfterLoad": 0,
+      "requestsAfterLoadList": [],
+      "cdpRequestUrls": [
+        "file://.../index.html",
+        "data:image/png;base64,... (the inline logo; not a network request)"
+      ],
+      "websockets": 0,
+      "consoleErrors": [],
+      "cspViolations": [],
+      "exampleSummary": "6 not in your facts · 5 backed by your facts",
+      "redMarks": 6,
+      "greenMarks": 5
+    },
+    {
+      "url": "http://127.0.0.1:<port>/",
+      "documentRequests": [
+        "document"
+      ],
+      "requestsAfterLoad": 0,
+      "requestsAfterLoadList": [],
+      "cdpRequestUrls": [
+        "http://127.0.0.1:<port>/",
+        "data:image/png;base64,... (the inline logo; not a network request)"
+      ],
+      "websockets": 0,
+      "consoleErrors": [],
+      "cspViolations": [],
+      "exampleSummary": "6 not in your facts · 5 backed by your facts",
+      "redMarks": 6,
+      "greenMarks": 5
+    }
+  ],
+  "serverHits": [
+    "/"
+  ]
+}

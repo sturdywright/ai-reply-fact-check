@@ -1,0 +1,93 @@
+{
+  "when": "2026-12-31T13:52:04.085Z",
+  "unitTests": {
+    "pass": 19,
+    "fail": 0
+  },
+  "fixtures": {
+    "replies": 30,
+    "planted": 48,
+    "caught": 48,
+    "caughtRed": 48,
+    "caughtAmber": 0,
+    "recall": 1,
+    "supported": 86,
+    "falseFlags": 0,
+    "supportedNotExtracted": 0,
+    "worstFalseFlagsInOneReply": 0,
+    "derived": 3,
+    "derivedShownGreen": 0,
+    "unlabelledClaims": 0
+  },
+  "fixturesPass": true,
+  "holdout": {
+    "replies": 10,
+    "planted": 27,
+    "caught": 23,
+    "caughtRed": 23,
+    "caughtAmber": 0,
+    "recall": 0.8518518518518519,
+    "supported": 28,
+    "falseFlags": 2,
+    "supportedNotExtracted": 0,
+    "worstFalseFlagsInOneReply": 2,
+    "derived": 1,
+    "derivedShownGreen": 0,
+    "unlabelledClaims": 0
+  },
+  "holdoutMisses": [
+    {
+      "id": "h02",
+      "text": "Saturday",
+      "status": "green",
+      "reason": "Inside your opening days."
+    },
+    {
+      "id": "h03",
+      "text": "10%",
+      "status": "green",
+      "reason": "In your facts."
+    },
+    {
+      "id": "h06",
+      "text": "Thursday",
+      "status": "green",
+      "reason": "Your facts mention this day."
+    },
+    {
+      "id": "h09",
+      "text": "9:00 am",
+      "status": "green",
+      "reason": "In your facts."
+    }
+  ],
+  "holdoutFalseFlags": [
+    {
+      "id": "h06",
+      "text": "warranty",
+      "status": "red",
+      "reason": "Your facts use this word, but not for this (closest: \"Bringing a bike back for a covered warranty problem has no repair check fee.\")."
+    },
+    {
+      "id": "h06",
+      "text": "no charge",
+      "status": "red",
+      "reason": "Your facts use this word, but not for this (closest: \"Bringing a bike back for a covered warranty problem has no repair check fee.\")."
+    }
+  ],
+  "network": [
+    {
+      "url": "file://.../index.html",
+      "requestsAfterLoad": 0,
+      "websockets": 0,
+      "cspViolations": 0
+    },
+    {
+      "url": "http://127.0.0.1:<port>/",
+      "requestsAfterLoad": 0,
+      "websockets": 0,
+      "cspViolations": 0
+    }
+  ],
+  "networkPass": true
+}

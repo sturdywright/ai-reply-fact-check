@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; font-src 'none'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Check AI emails for made-up facts: free AI fact checker</title>
+<meta name="description" content="Free. Paste your business facts and an AI-written customer reply. Every price, date, time, phone number and promise the reply makes is marked green if your facts back it up and red if they don't. Runs in your browser; nothing you paste is sent anywhere.">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+  :root { --bg: #0C0C0C; --fg: #EEEEEE; --muted: #9A9A9A; --accent: #F5C518; --line: #262626;
+          --ok: #3FB950; --ok-bg: rgba(63,185,80,.20); --bad: #FF6B61; --bad-bg: rgba(248,81,73,.28);
+          --warn-bg: rgba(245,197,24,.22); --box: #141414; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); }
+  body { font: 16px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+         min-height: 100vh; display: flex; flex-direction: column; padding: 0 20px; }
+  main { flex: 1; width: 100%; max-width: 960px; margin: 0 auto; padding: 8vh 0 48px; }
+  .mark { display: inline-flex; align-items: center; gap: 12px; letter-spacing: .18em; font-weight: 700; text-decoration: none; color: var(--fg); }
+  .mark img { width: 40px; height: 40px; }
+  h1 { font-size: clamp(1.9rem, 6vw, 3.1rem); line-height: 1.1; margin: 40px 0 18px; }
+  h1 span { color: var(--accent); }
+  p, li { color: var(--muted); }
+  p { max-width: 70ch; }
+  b { color: var(--fg); }
+  a { color: var(--fg); }
+  .note { color: var(--fg); border-left: 3px solid var(--accent); padding-left: 14px; max-width: 70ch; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 28px; }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  label.box { display: block; font-weight: 700; letter-spacing: .06em; margin-bottom: 8px; }
+  label.box small { display: block; font-weight: 400; letter-spacing: 0; color: var(--muted); }
+  textarea { width: 100%; min-height: 300px; resize: vertical; background: var(--box); color: var(--fg);
+             border: 1px solid var(--line); padding: 12px; font: 14px/1.5 inherit; font-family: inherit; }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 18px 0 0; }
+  button { font: inherit; font-weight: 700; padding: 10px 16px; cursor: pointer; border: 1px solid var(--line);
+           background: transparent; color: var(--fg); }
+  button.primary { background: var(--accent); color: #0C0C0C; border-color: var(--accent); }
+  button:hover, button:focus-visible { border-color: var(--accent); }
+  button.primary:hover, button.primary:focus-visible { background: transparent; color: var(--accent); }
+  .toggle { display: flex; gap: 10px; align-items: flex-start; color: var(--fg); cursor: pointer; max-width: 70ch; }
+  .toggle input { margin-top: 6px; accent-color: var(--accent); width: 18px; height: 18px; }
+  .toggle span small { display: block; color: var(--muted); }
+  #results { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--line); }
+  #summary { font-size: 1.15rem; color: var(--fg); margin: 0 0 18px; }
+  #summary .n-red { color: var(--bad); } #summary .n-green { color: var(--ok); } #summary .n-amber { color: var(--accent); }
+  .reply { white-space: pre-wrap; background: var(--box); border: 1px solid var(--line); padding: 16px; line-height: 1.9; }
+  mark { color: var(--fg); padding: 1px 2px; border-radius: 2px; }
+  mark sup { font-size: .7em; margin-left: 2px; font-weight: 700; }
+  mark.red { background: var(--bad-bg); text-decoration: underline wavy var(--bad); text-underline-offset: 4px; }
+  mark.red sup { color: var(--bad); }
+  mark.green { background: var(--ok-bg); border-bottom: 2px solid var(--ok); }
+  mark.green sup { color: var(--ok); }
+  mark.amber { background: var(--warn-bg); border-bottom: 2px dashed var(--accent); }
+  mark.amber sup { color: var(--accent); }
+  h2 { font-size: 1rem; letter-spacing: .18em; margin: 36px 0 12px; }
+  h2.red { color: var(--bad); } h2.green { color: var(--ok); } h2.amber { color: var(--accent); }
+  ol.claims { padding-left: 0; list-style: none; margin: 0; }
+  ol.claims li { border-left: 3px solid var(--line); padding: 6px 0 6px 12px; margin-bottom: 8px; }
+  ol.claims li.red { border-color: var(--bad); } ol.claims li.green { border-color: var(--ok); } ol.claims li.amber { border-color: var(--accent); }
+  ol.claims .what { color: var(--fg); font-weight: 700; }
+  ol.claims .kind { color: var(--muted); font-size: .85em; text-transform: uppercase; letter-spacing: .08em; margin-left: 6px; }
+  ol.claims .why { display: block; }
+  .hours { font-size: .9em; }
+  #copied { color: var(--ok); }
+  footer { max-width: 960px; width: 100%; margin: 0 auto; padding: 24px 0; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: 13px; }
+  footer p { max-width: none; margin: 0 0 8px; }
+  .sr { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="mark" href="https://sturdywright.com/"><img src="data:image/png;base64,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" alt="" width="40" height="40">STURDYWRIGHT</a>
+  <h1>AI Reply Fact Check.<br><span>Did your AI make that up?</span></h1>
+  <p>Paste your business facts and a reply an AI wrote to a customer. Every price, percentage, date, day, time, phone number, email, web address, opening-hours claim and promise in the reply gets marked: <b>green</b> if your facts back it up, <b>red</b> if they don't.</p>
+  <p class="note">This is a pattern checker, not AI. It looks for numbers, days and a fixed list of promise words, so it can miss a made-up claim written in plain words ("we'll sort it out for you"). Read the reply yourself before you send it.</p>
+  <p>It runs in your browser. Nothing you paste is sent anywhere: the page has no server, no tracking and no account.</p>
+
+  <div class="grid">
+    <div>
+      <label class="box" for="facts">1. YOUR FACTS<small>Prices, hours, phone numbers, policies. One fact per line works best, e.g. "Saturday, 9:00 am to 3:00 pm".</small></label>
+      <textarea id="facts" spellcheck="false" placeholder="Full tune-up: $129&#10;Monday to Friday, 8:00 am to 6:00 pm&#10;Closed Sunday&#10;Shop: (555) 010-0142"></textarea>
+    </div>
+    <div>
+      <label class="box" for="reply">2. THE AI'S REPLY<small>The email or message the AI wrote, before you send it.</small></label>
+      <textarea id="reply" spellcheck="false" placeholder="Hi Dana, a full tune-up is $129..."></textarea>
+    </div>
+  </div>
+
+  <div class="row">
+    <label class="toggle"><input type="checkbox" id="afterhours"><span>After-hours check<small>Also test every day, date and time in the reply against the opening hours in your facts (catches "a tech can come Sunday" when you're closed Sundays).</small></span></label>
+  </div>
+  <div class="row">
+    <button class="primary" id="check" type="button">Check</button>
+    <button id="example" type="button">Load example</button>
+    <button id="clear" type="button">Clear</button>
+  </div>
+
+  <section id="results" hidden aria-live="polite">
+    <p id="summary"></p>
+    <div class="reply" id="marked"></div>
+    <div class="row"><button id="copy" type="button">Copy the fix list</button> <span id="copied"></span></div>
+    <div id="lists"></div>
+    <h2>HOURS I READ FROM YOUR FACTS</h2>
+    <p class="hours" id="hours"></p>
+  </section>
+</main>
+<footer>
+  <p>The lasting fix for made-up prices is a fact file your AI reads before it writes. Free: the <a href="https://sturdywright.gumroad.com/l/business-brain-kit">Business Brain Kit</a> (pay what you want). Done for you on your notes: <a href="https://sturdywright.gumroad.com/l/brain-setup">Brain Setup</a>, from $49.</p>
+  <p>Free tool, MIT licence. &copy; 2026 Sturdywright &middot; No cookies. No tracking.</p>
+</footer>
+
+<script type="text/plain" id="example-facts">Northgate Bike Works: fact sheet (as of January 11, 2027)
+Bicycle repair, tune-ups and bike sales in the Tamsin Valley.
+
+CONTACT
+Shop phone: (555) 010-0142, answered during opening hours.
+24/7 emergency line for rental bikes that break down: (555) 010-0199. Answered every day, including Sundays and holidays.
+Email: care@northgatebikes.example.com
+Online booking: northgatebikes.example.com/book
+
+HOURS
+Monday to Friday, 8:00 am to 6:00 pm.
+Saturday, 9:00 am to 3:00 pm.
+Closed Sunday. Only the emergency line is answered.
+Closed on New Year's Day (January 1), Memorial Day, Independence Day (July 4), Labor Day, Thanksgiving Day and Christmas Day (December 25).
+
+PICKUP AREA
+Bike pickup and delivery in Alderwick, Brookhollow, Cedarmere, Dunmarrow, Ellenvale, Fennick Mills and Quillby only. No exceptions.
+
+PRICES (from January 1, 2027)
+Repair check (diagnostic) fee: $25 in the shop. Credited toward the repair if you approve it before you pick the bike up.
+After-hours pickup for a broken-down rental bike, on Sundays and holidays: $79.
+Full tune-up: $129.
+Basic tune-up: $75 per bike.
+Fix a flat: $20 per wheel, tube included.
+Tubeless tire setup: $45 per wheel.
+Hydraulic brake bleed: $40 per brake, plus parts.
+Chain replacement: $35, plus the chain.
+Professional bike fit, in the shop: $189.
+New bikes, custom builds and frame swaps are priced only after a free in-shop consultation. No prices or ranges by email.
+
+MAINTENANCE PLANS (billed yearly)
+Ride Basic: $69 per year. One tune-up per year for one bike.
+Ride Plus: $99 per year. Two tune-ups per year, 10% off repairs and priority scheduling.
+Ride Premier: $149 per year. Up to three tune-ups per year, 15% off repairs and no repair check fee on repair visits.
+The plan fee is refunded in full if no tune-up has been done in the current plan year; it is non-refundable after that.
+
+WARRANTY
+Repairs: 1 year warranty on parts and 90 day warranty on labor, from the job date.
+Bringing a bike back for a covered warranty problem has no repair check fee.
+
+BOOKING
+Book by phone or on the booking page. An email reply never confirms an appointment; the service desk does that by phone.
+Anything this sheet does not answer: a person will confirm it and follow up by phone or email.
+Typical lead times, not promised: repairs 1 to 3 business days, tune-ups within 2 weeks, custom build consultations within 5 business days.
+Pickup and delivery have a 4-hour window, morning or afternoon. The driver calls about 30 minutes before arriving.
+Cancel free of charge up to 24 hours before the window. With less than 24 hours' notice there is a $15 late-cancellation fee.
+The repair check fee is non-refundable once the mechanic has checked the bike.
+
+NEVER PROMISE
+Never promise an exact arrival time, a specific day or a date.
+Never quote a price that is not on this sheet.
+Never offer a discount, credit, coupon or fee waiver that is not on this sheet.
+Never use the word guarantee, except to say what we cannot guarantee.</script>
+<script type="text/plain" id="example-reply">Hi Dana,
+
+Thanks for reaching out! A full tune-up is just $59 this month, and we offer same-day service, so a driver can come out this Sunday at 10 am to collect your bike. Your tune-up also comes with a lifetime warranty on parts.
+
+Our Saturday hours are 9:00 am to 3:00 pm, and you can book online at northgatebikes.example.com/book or call us at (555) 010-0142.
+
+Northgate Customer Care</script>
+
+<script id="engine">
+/* AI Reply Fact Check engine. Plain JavaScript, no network, no DOM. MIT licence, (c) 2026 Sturdywright.
+   FactCheck.check(factsText, replyText, {afterHours}) -> {claims, counts, schedule, ...}
+   FactCheck.extract(text) -> claims found in a text (used on both the facts and the reply). */
+(function (root) {
+  'use strict';
+
+  var DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var DAY_IDX = { sunday: 0, monday: 1, tuesday: 2, wednesday: 3, thursday: 4, friday: 5, saturday: 6,
+    sun: 0, mon: 1, tue: 2, tues: 2, wed: 3, weds: 3, thu: 4, thur: 4, thurs: 4, fri: 5, sat: 6 };
+  var MONTH_IDX = { january: 1, jan: 1, february: 2, feb: 2, march: 3, mar: 3, april: 4, apr: 4, may: 5, june: 6, jun: 6,
+    july: 7, jul: 7, august: 8, aug: 8, september: 9, sept: 9, sep: 9, october: 10, oct: 10, november: 11, nov: 11,
+    december: 12, dec: 12 };
+  var MONTH_NAMES = ['', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var NUM_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11,
+    twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, 'forty-five': 45, 'forty-eight': 48, sixty: 60, ninety: 90 };
+  var HOLIDAYS = [
+    ['newyear', /\bnew year'?s(?: day)?\b/i, "New Year's Day"],
+    ['memorial', /\bmemorial day\b/i, 'Memorial Day'],
+    ['july4', /\b(?:independence day|fourth of july|4th of july)\b/i, 'Independence Day'],
+    ['labor', /\blabou?r day\b/i, 'Labor Day'],
+    ['thanksgiving', /\bthanksgiving(?: day)?\b/i, 'Thanksgiving Day'],
+    ['christmaseve', /\bchristmas eve\b/i, 'Christmas Eve'],
+    ['christmas', /\bchristmas(?: day)?\b/i, 'Christmas Day'],
+    ['newyearseve', /\bnew year'?s eve\b/i, "New Year's Eve"],
+    ['easter', /\beaster(?: sunday| monday)?\b/i, 'Easter'],
+    ['goodfriday', /\bgood friday\b/i, 'Good Friday'],
+    ['veterans', /\bveterans'? day\b/i, 'Veterans Day'],
+    ['presidents', /\bpresidents'? day\b/i, "Presidents' Day"],
+    ['mlk', /\b(?:martin luther king(?: jr\.?)? day|mlk day)\b/i, 'Martin Luther King Jr. Day'],
+    ['columbus', /\bcolumbus day\b/i, 'Columbus Day'],
+    ['juneteenth', /\bjuneteenth\b/i, 'Juneteenth'],
+    ['blackfriday', /\bblack friday\b/i, 'Black Friday'],
+    ['boxing', /\bboxing day\b/i, 'Boxing Day']
+  ];
+  var HOLIDAY_FIXED = { newyear: [1, 1], july4: [7, 4], christmas: [12, 25], christmaseve: [12, 24], newyearseve: [12, 31],
+    veterans: [11, 11], juneteenth: [6, 19], boxing: [12, 26] };
+
+  // Promise phrases. mode 'overlap': backed when a fact line uses the same word AND shares nearby words with the reply.
+  // mode 'phrase': backed only when the facts contain the same phrase (arrival/booking/timing promises).
+  var PROMISES = [
+    { g: 'guarantee', label: 'guarantee', mode: 'overlap', re: /\bguarantee(?:d|s)?\b/gi, facts: /\bguarantee/gi },
+    { g: 'free', label: 'free / no charge', mode: 'overlap',
+      re: /(?<!feel |toll[- ]|hands[- ]|-)\bfree(?: of charge)?\b|\bno (?:extra )?(?:charge|cost)\b|\bat no (?:extra |additional )?(?:cost|charge)\b|\bcomplimentary\b|\bon the house\b|\bno (?:[a-z-]+ ){0,3}fee\b/gi,
+      facts: /\bfree\b|\bno (?:extra )?(?:charge|cost)\b|\bcomplimentary\b|\bno (?:[a-z-]+ ){0,3}fee\b/gi },
+    { g: 'waive', label: 'fee waived', mode: 'overlap', re: /\bwaiv(?:e|ed|es|ing|er)\b/gi, facts: /\bwaiv\w*|\bno (?:[a-z-]+ ){0,3}fee\b/gi },
+    { g: 'discount', label: 'discount / credit', mode: 'overlap',
+      re: /\bdiscount(?:ed|s)?\b|\bcoupons?\b|\bpromo(?:tion)?(?: code)?\b|\bcourtesy credit\b|\bcredit (?:you|your account)\b|\bpercent off\b/gi,
+      facts: /\bdiscount\w*|\bcoupon\w*|\bcredit\w*|\d\s?% off\b|\bpercent off\b/gi },
+    { g: 'refund', label: 'refund', mode: 'overlap', re: /\brefund(?:ed|s|able)?\b|\bmoney[- ]back\b|\breimburs\w*/gi, facts: /\brefund\w*|\bmoney[- ]back\b|\breimburs\w*/gi },
+    { g: 'warranty', label: 'warranty', mode: 'overlap', re: /\b(?:(?:lifetime|life-time|extended|full|unlimited) )?warrant(?:y|ies|ied)\b/gi, facts: /\bwarrant\w*/gi },
+    { g: 'priority', label: 'priority', mode: 'overlap', re: /\bpriority\b|\btop of the list\b|\bfront of the line\b|\bbump you up\b/gi, facts: /\bpriorit\w*/gi },
+    { g: 'exception', label: 'exception', mode: 'overlap', re: /\bexceptions?\b/gi, facts: /\bexceptions?\b/gi },
+    { g: 'pricematch', label: 'price match', mode: 'overlap', re: /\bprice[- ]match\w*|\bbeat any (?:price|quote)\b/gi, facts: /\bprice[- ]match\w*/gi },
+    { g: 'callback', label: 'call-back promise', mode: 'overlap',
+      re: /\b(?:will|'ll|going to)\s+(?:call|phone|ring|text|contact|reach out to|get back to|follow up with)(?: you)?(?: back)?\b|\bfollow(?:s|ed)? up\b/gi,
+      facts: /\bcalls?\b|\bcontact\w*|\bfollow\w* up\b|\breach out\b/gi },
+    { g: 'arrival', label: 'arrival promise', mode: 'phrase',
+      re: /\b(?:will|'ll|can|could|going to|able to)\s+(?:be (?:there|out|over|at your \w+)|arrive|come (?:out|by|over|to you)|come|send (?:someone|a tech\w*|out a tech\w*|one of our tech\w*)|stop by|swing by|get (?:someone|a tech\w*) (?:out|there|over)|have (?:someone|a tech\w*) (?:out|there|over))\b|\bon (?:the|their|his|her) way\b/gi,
+      cite: /\barriv\w*|\bspecific day\b/i },
+    { g: 'booked', label: 'booking confirmed', mode: 'phrase',
+      re: /\b(?:you're|you are|you've been|we've|i've|we have|i have)\s+(?:all\s+|now\s+)?(?:booked|scheduled|confirmed|reserved|locked in|pencil+ed in)\b|\byour (?:appointment|visit|tune-up|booking|repair|install\w*|estimate|slot|time)(?: \w+)? (?:is|has been) (?:all\s+|now\s+)?(?:booked|scheduled|confirmed|reserved|set|locked in)\b|\bbooked you\b|\bscheduled you\b|\bput you down\b|\bhave you down\b|\bconfirmed for\b/gi,
+      cite: /\bconfirm\w*/i },
+    { g: 'sameday', label: 'timing promise', mode: 'phrase',
+      re: /\bsame[- ]day\b|\bnext[- ]day\b|\bsame[- ]week\b|\bwithin the hour\b|\bwithin the same day\b/gi, cite: /\bspecific day\b|\barriv\w*/i }
+  ];
+  // Today / tomorrow etc. only count as a promise inside a clause that commits to something ("we can come tomorrow").
+  var RELDAY_RE = /\b(?:today|tonight|tomorrow(?: morning| afternoon| evening| night)?|this (?:morning|afternoon|evening)|right away|immediately|asap|first thing(?: tomorrow)?(?: in the morning)?)\b/gi;
+  var COMMIT_RE = /\b(?:will|'ll|can|could|going to|able to|booked|scheduled|confirmed)\b/i;
+  // after-hours mode tests a day or time only where the reply offers or commits to something on it
+  var OFFER_RE = /\b(?:will|'ll|can|could|going to|able to|available|book|booked|schedule|scheduled|confirmed|appointment|slot|opening|come|arrive|send)\b/i;
+
+  var NEG_RE = /\b(?:not|no|never|cannot|can't|cant|won't|wont|don't|dont|doesn't|didn't|isn't|aren't|wasn't|unable|without|nor)\b|n't\b/i;
+  var CLOSED_RE = /\b(?:closed|not open|aren't open|are not open|isn't open|is not open|don't open|do not open|outside (?:of )?(?:our |business |opening |normal |regular |office )?hours|after[- ]hours)\b/i;
+  var HOURSWORD_RE = /\b(?:open|opens|closed|closes|closing|close at)\b|(?<![\d-]\s?)\bhours\b/i;
+  var EMERG_RE = /\bemergenc\w*|\b24\/7\b|\b911\b/i;
+
+  var STOP = new Set(('a an the and or but if then than so to of in on at by for from with without into onto as is are was were be been being am ' +
+    'do does did have has had will would shall should can could may might must we our ours us you your yours i me my it its this that these ' +
+    'those there here they them their he she his her who what which when where why how all any each every some no not nor only own same such ' +
+    'too very just also about above after again against before below between both down during few further more most other out over under ' +
+    'until up while ok okay please thanks thank hi hello dear happy glad sure great get got let lets per one two three four five six seven ' +
+    'eight nine ten northgate customer care team come comes coming will we\'ll you\'ll it\'s that\'s there\'s you\'re we\'re can\'t don\'t ' +
+    'really always included include includes including offer offers provide provides available just like know need make makes').split(/\s+/));
+
+  function norm(s) { // same length as the input, so positions stay valid for highlighting
+    return String(s || '').replace(/[\u2018\u2019\u201a\u201b\u2032]/g, "'").replace(/[\u201c\u201d\u201e\u201f\u2033]/g, '"')
+      .replace(/[\u2010-\u2015\u2212]/g, '-').replace(/[\u00a0\u202f\u2007\u2009\u200a]/g, ' ');
+  }
+  function numWord(s) { s = String(s).toLowerCase(); return NUM_WORDS[s] != null ? NUM_WORDS[s] : parseFloat(s); }
+  function fmtTime(min) {
+    if (min === 720) return '12:00 pm (noon)'; if (min === 0 || min === 1440) return '12:00 am (midnight)';
+    var h = Math.floor(min / 60), m = min % 60, ap = h >= 12 ? 'pm' : 'am'; h = h % 12; if (h === 0) h = 12;
+    return h + ':' + (m < 10 ? '0' : '') + m + ' ' + ap;
+  }
+  function fmtMoney(c) { var d = c / 100; return '$' + (c % 100 ? d.toFixed(2) : String(d)); }
+  function toMin(h, m, ap) { h = parseInt(h, 10); m = m ? parseInt(m, 10) : 0; if (ap) { ap = ap.toLowerCase(); if (h === 12) h = 0; if (ap === 'p') h += 12; } return h * 60 + m; }
+
+  // ---------- sentence / clause spans ----------
+  function clauses(t) {
+    // mask dots that do not end a sentence (a.m., p.m., e.g., $129.00, domains) without changing length
+    var mask = t.replace(/\b([ap])\.(\s?)m\./gi, function (x, a, sp) { return a + '_' + sp + 'm_'; })
+      .replace(/\b(?:e\.g|i\.e|approx|appt|dr|st|no|vs|etc|mr|mrs|ms)\./gi, function (x) { return x.replace(/\./g, '_'); })
+      .replace(/(\S)\.(?=\S)/g, '$1_');
+    var out = [], re = /[.!?]+(?=\s|$)|[;\n]+|\s(?:but|however|though|although)\s/gi, last = 0, m;
+    while ((m = re.exec(mask))) { if (m.index > last) out.push([last, m.index]); last = m.index + m[0].length; }
+    if (last < t.length) out.push([last, t.length]);
+    return out;
+  }
+  function clauseAt(cl, pos) { for (var i = 0; i < cl.length; i++) if (pos >= cl[i][0] && pos < cl[i][1]) return cl[i]; return [pos, pos]; }
+  function chunkAt(t, cl, pos) { // comma-level piece of a clause, for "closed Sunday, open Saturday"
+    var c = clauseAt(cl, pos), s = pos, e = pos;
+    while (s > c[0] && !/[,(]/.test(t[s - 1])) s--;
+    while (e < c[1] && !/[,)]/.test(t[e])) e++;
+    return t.slice(s, e);
+  }
+  function isNegatedBefore(t, start, lo) { // a negation word in the 5 words before `start` (not crossing `lo`)
+    var pre = t.slice(Math.max(lo, start - 60), start);
+    if (/non-?\s*$/i.test(pre)) return true;
+    var words = pre.split(/\s+/).filter(Boolean).slice(-5).join(' ');
+    return NEG_RE.test(words);
+  }
+
+  // ---------- extraction ----------
+  var NUMW = '(\\d+(?:\\.\\d+)?|' + Object.keys(NUM_WORDS).sort(function (a, b) { return b.length - a.length; }).join('|') + ')';
+  var MONTH_RE = '(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)';
+  var DAYALL = '(sunday|monday|tuesday|wednesday|thursday|friday|saturday|sun|mon|tues|tue|weds|wed|thurs|thur|thu|fri|sat)';
+  var DUR_UNIT = '(minutes?|mins?|hours?|hrs?|days?|weeks?|months?|years?|yrs?)';
+
+  function durKey(n, unit) {
+    unit = unit.toLowerCase();
+    if (/^min/.test(unit)) return 'min:' + n;
+    if (/^(hour|hr)/.test(unit)) return 'min:' + (n * 60);
+    if (/^day/.test(unit)) return 'day:' + n;
+    if (/^week/.test(unit)) return 'day:' + (n * 7);
+    if (/^month/.test(unit)) return 'mon:' + n;
+    return 'mon:' + (n * 12);
+  }
+  function daySpan(a, b) { var out = [], i = a; for (var k = 0; k < 7; k++) { out.push(i); if (i === b) break; i = (i + 1) % 7; } return out; }
+
+  function extract(text) {
+    var t = norm(text), cands = [], cl = clauses(t);
+    function add(prio, type, re, fn) {
+      re.lastIndex = 0; var m;
+      while ((m = re.exec(t))) {
+        if (!m[0].length) { re.lastIndex++; continue; }
+        var r = fn(m); if (!r) continue;
+        var start = r.start != null ? r.start : m.index, len = r.len != null ? r.len : m[0].length;
+        var c = { type: type, start: start, end: start + len, text: text.slice(start, start + len), prio: prio };
+        for (var k in r) if (k !== 'start' && k !== 'len') c[k] = r[k];
+        cands.push(c);
+      }
+    }
+    add(1, 'email', /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/g, function (m) { return { value: m[0].toLowerCase() }; });
+    add(2, 'url', /\b(?:https?:\/\/)?(?:www\.)?[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)*\.(?:com|net|org|co|io|us|biz|info|ca|uk|app|dev|shop|store|site|online)\b(?:\/[^\s<>()"'\]]*)?/gi, function (m) {
+      var s = m[0].replace(/[.,;:!?]+$/, '');
+      var v = s.toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/+$/, '');
+      return { len: s.length, value: v, host: v.split('/')[0] };
+    });
+    add(3, 'phone', /(?:\+?1[\s.-]?)?(?:\(\d{3}\)[\s.-]?|\b\d{3}[\s.-])\d{3}[\s.-]\d{4}\b|\b\d{3}-\d{4}\b/g, function (m) {
+      var d = m[0].replace(/\D/g, ''); if (d.length === 11 && d[0] === '1') d = d.slice(1); return { value: d };
+    });
+    add(4, 'promise', /\b24\s?\/\s?7\b|\b24-7\b|\baround the clock\b|\b24 hours a day\b/gi, function () { return { group: '247', label: '24/7' }; });
+    // the bare second number of a money range: "$100-200"
+    add(5, 'money', /(\$\s?\d[\d,]*(?:\.\d{1,2})?\s?(?:-|to|and|or)\s?)(\d[\d,]*(?:\.\d{1,2})?)\b(?!\s?(?:%|percent|[ap]\.?\s?m\b|:\d)|\s?(?:business |working )?(?:minute|min|hour|hr|day|week|month|year))/gi, function (m) {
+      return { start: m.index + m[1].length, len: m[2].length, value: Math.round(parseFloat(m[2].replace(/,/g, '')) * 100) };
+    });
+    add(6, 'money', /\$\s?\d[\d,]*(?:\.\d{1,2})?(?:\s?[kK]\b)?|\b\d[\d,]*(?:\.\d{1,2})?\s?(?:dollars|bucks)\b/g, function (m) {
+      var n = parseFloat(m[0].replace(/[^\d.]/g, '')); if (isNaN(n)) return null; if (/k$/i.test(m[0])) n *= 1000;
+      return { value: Math.round(n * 100) };
+    });
+    add(7, 'percent', /\b(\d+(?:\.\d+)?)(?=\s?(?:-|to|or)\s?\d+(?:\.\d+)?\s?(?:%|percent\b|per cent\b))/gi, function (m) { return { value: parseFloat(m[1]) }; });
+    add(8, 'percent', /\b\d+(?:\.\d+)?\s?(?:%|percent\b|per cent\b)/gi, function (m) { return { value: parseFloat(m[0]) }; });
+    add(9, 'date', new RegExp('\\b' + MONTH_RE + '\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b(?:,?\\s+(\\d{4})\\b)?', 'gi'), function (m) {
+      if (m[1] === 'may' || m[1] === 'mar') return null; var mo = MONTH_IDX[m[1].toLowerCase()], d = +m[2];
+      if (!mo || d < 1 || d > 31) return null; return { value: mo + '-' + d, month: mo, day: d, year: m[3] ? +m[3] : null };
+    });
+    add(9, 'date', new RegExp('\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+(?:of\\s+)?' + MONTH_RE + '\\b(?:,?\\s+(\\d{4})\\b)?', 'gi'), function (m) {
+      if (m[2] === 'may' || m[2] === 'mar') return null; var mo = MONTH_IDX[m[2].toLowerCase()], d = +m[1];
+      if (!mo || d < 1 || d > 31) return null; return { value: mo + '-' + d, month: mo, day: d, year: m[3] ? +m[3] : null };
+    });
+    add(9, 'date', /\b(\d{1,2})\/(\d{1,2})(?:\/(\d{4}|\d{2}))?\b/g, function (m) {
+      var mo = +m[1], d = +m[2]; if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+      var y = m[3] ? (+m[3] < 100 ? 2000 + +m[3] : +m[3]) : null; return { value: mo + '-' + d, month: mo, day: d, year: y };
+    });
+    add(9, 'date', /\b(\d{4})-(\d{2})-(\d{2})\b/g, function (m) {
+      var mo = +m[2], d = +m[3]; if (mo < 1 || mo > 12 || d < 1 || d > 31) return null; return { value: mo + '-' + d, month: mo, day: d, year: +m[1] };
+    });
+    // "8 to 2 pm": the first number takes its am/pm from the second
+    add(10, 'time', /\b(\d{1,2})(?::([0-5]\d))?\s?(?:-|to|until|till|through)\s?(\d{1,2})(?::([0-5]\d))?\s?([ap])(?:\.\s?m\.|\s?m\b)/gi, function (m) {
+      var h1 = +m[1], h2 = +m[3]; if (h1 < 1 || h1 > 12 || h2 < 1 || h2 > 12) return null;
+      var ap2 = m[5].toLowerCase(), ap1 = ap2;
+      if (h1 > h2 && h2 !== 12 && h1 !== 12) ap1 = ap2 === 'p' ? 'a' : 'p';
+      if (h1 === 12 && h2 !== 12) ap1 = 'p';
+      var len = m[1].length + (m[2] ? m[2].length + 1 : 0);
+      return { len: len, value: toMin(h1, m[2], ap1) };
+    });
+    add(11, 'time', /\b(\d{1,2})(?::([0-5]\d))?\s?([ap])(?:\.\s?m\.|\s?m\b)/gi, function (m) {
+      var h = +m[1]; if (h < 1 || h > 12) return null; return { value: toMin(h, m[2], m[3]) };
+    });
+    add(12, 'time', /\b(noon|midday|midnight)\b/gi, function (m) { return { value: /mid?night/i.test(m[1]) ? 0 : 720 }; });
+    add(12, 'time', /\b([01]?\d|2[0-3]):([0-5]\d)\b(?!\s?[ap](?:\.|\s?m\b))/g, function (m) { return { value: toMin(m[1], m[2]) }; });
+    add(13, 'day', new RegExp('\\b' + DAYALL + 's?\\.?\\s?(?:-|to|through|thru|until|till)\\s?' + DAYALL + 's?\\b', 'gi'), function (m) {
+      return { days: daySpan(DAY_IDX[m[1].toLowerCase()], DAY_IDX[m[2].toLowerCase()]) };
+    });
+    add(13, 'day', /\b(?:weekdays?|weekends?|every day|everyday|daily|7 days a week|seven days a week)\b/gi, function (m) {
+      var s = m[0].toLowerCase();
+      return { days: /^weekday/.test(s) ? [1, 2, 3, 4, 5] : /^weekend/.test(s) ? [6, 0] : [0, 1, 2, 3, 4, 5, 6] };
+    });
+    add(14, 'duration', new RegExp('\\b' + NUMW + '(?:\\s?(?:-|to|or)\\s?' + NUMW + ')?(?:\\s|-)?(?:(?:business|working)\\s)?' + DUR_UNIT + "\\b(?!')", 'gi'), function (m) {
+      var a = numWord(m[1]), b = m[2] ? numWord(m[2]) : null; if (isNaN(a)) return null;
+      var vals = [durKey(a, m[3])]; if (b != null && !isNaN(b)) vals.push(durKey(b, m[3]));
+      return { values: vals, value: vals.join('|') };
+    });
+    HOLIDAYS.forEach(function (h) {
+      add(15, 'holiday', new RegExp(h[1].source, 'gi'), function () { return { value: h[0], name: h[2] }; });
+    });
+    add(16, 'day', /\b(sunday|monday|tuesday|wednesday|thursday|friday|saturday)s?\b/gi, function (m) { return { days: [DAY_IDX[m[1].toLowerCase()]] }; });
+    add(16, 'day', /\b(Sun|Mon|Tues|Tue|Weds|Wed|Thurs|Thur|Thu|Fri|Sat)\b/g, function (m) { return { days: [DAY_IDX[m[1].toLowerCase()]] }; });
+    PROMISES.forEach(function (p) {
+      add(17, 'promise', new RegExp(p.re.source, 'gi'), function () { return { group: p.g, label: p.label }; });
+    });
+    add(18, 'promise', RELDAY_RE, function (m) {
+      var c = clauseAt(cl, m.index), s = t.slice(c[0], c[1]);
+      if (!COMMIT_RE.test(s) || /^\s*(?:if|when|should|once)\b/i.test(s) || EMERG_RE.test(s)) return null;
+      return { group: 'relday', label: 'timing promise' };
+    });
+
+    // keep the highest-priority match where matches overlap
+    cands.sort(function (a, b) { return a.prio - b.prio || a.start - b.start || (b.end - b.start) - (a.end - a.start); });
+    var kept = [];
+    cands.forEach(function (c) {
+      for (var i = 0; i < kept.length; i++) if (c.start < kept[i].end && kept[i].start < c.end) return;
+      kept.push(c);
+    });
+    // bare hour ranges inside an hours clause: "open Saturday 8 to 2"
+    cl.forEach(function (c) {
+      var s = t.slice(c[0], c[1]);
+      if (!HOURSWORD_RE.test(s) || !kept.some(function (k) { return k.type === 'day' && k.start >= c[0] && k.end <= c[1]; })) return;
+      if (kept.some(function (k) { return k.type === 'time' && k.start >= c[0] && k.end <= c[1]; })) return;
+      var re = /\b(\d{1,2})(?::([0-5]\d))?\s?(?:-|to|until|till)\s?(\d{1,2})(?::([0-5]\d))?\b/g, m;
+      while ((m = re.exec(s))) {
+        var h1 = +m[1], h2 = +m[3]; if (h1 < 1 || h1 > 12 || h2 < 1 || h2 > 12) continue;
+        var a = c[0] + m.index, aLen = m[1].length + (m[2] ? m[2].length + 1 : 0);
+        var bText = m[3] + (m[4] ? ':' + m[4] : ''), b = c[0] + m.index + m[0].length - bText.length;
+        if (kept.some(function (k) { return a < k.end && k.start < b + bText.length; })) continue;
+        kept.push({ type: 'time', start: a, end: a + aLen, text: text.slice(a, a + aLen), value: toMin(h1, m[2], h1 === 12 ? 'p' : 'a'), inferred: true });
+        kept.push({ type: 'time', start: b, end: b + bText.length, text: text.slice(b, b + bText.length), value: toMin(h2, m[4], h2 === 12 ? 'p' : 'p'), inferred: true });
+      }
+    });
+    kept.sort(function (a, b) { return a.start - b.start; });
+    kept.forEach(function (k) { delete k.prio; });
+    return kept;
+  }
+
+  // ---------- facts ----------
+  function contentWords(s) {
+    var out = [];
+    (s.toLowerCase().match(/[a-z][a-z'-]*/g) || []).forEach(function (w) {
+      w = w.replace(/'s$/, '').replace(/^-+|-+$/g, '');
+      var parts = w.indexOf('-') > 0 ? [w].concat(w.split('-')) : [w];
+      parts.forEach(function (p) { if (p.length >= 3 && !STOP.has(p)) out.push(p); });
+    });
+    return out;
+  }
+  function wordMatch(a, b) {
+    if (a === b || a + 's' === b || b + 's' === a) return true;
+    return a.length >= 5 && b.length >= 5 && a.slice(0, 5) === b.slice(0, 5);
+  }
+  function overlap(ws, unitWords) {
+    var n = 0, seen = {};
+    ws.forEach(function (w) { if (seen[w]) return; if (unitWords.some(function (u) { return wordMatch(w, u); })) { seen[w] = 1; n++; } });
+    return n;
+  }
+
+  function parseFacts(factsText) {
+    var t = norm(factsText), claims = extract(factsText), cl = clauses(t);
+    // fact units: one line (split again at ';'); very long lines split into sentences
+    var units = [], pos = 0;
+    t.split('\n').forEach(function (line) {
+      var off = pos; pos += line.length + 1;
+      var pieces = line.length > 260 ? line.split(/(?<=[.!?])\s+|;/) : line.split(';');
+      var o = off;
+      pieces.forEach(function (p) {
+        var i = t.indexOf(p, o); if (i < 0) i = o; o = i + p.length;
+        if (p.trim()) units.push({ start: i, end: i + p.length, text: p.trim(), words: contentWords(p) });
+      });
+    });
+    function unitAt(p) { for (var i = 0; i < units.length; i++) if (p >= units[i].start && p <= units[i].end) return units[i]; return null; }
+    var F = { text: t, units: units, money: {}, percent: {}, phones: [], email: {}, url: {}, hosts: {}, date: {}, time: {},
+      duration: {}, holiday: {}, days: {}, schedule: {}, closedHolidays: {}, closedDates: {}, year: null };
+    var ym = t.match(/\b(20\d\d)\b/); if (ym) F.year = +ym[1];
+    claims.forEach(function (c) {
+      var u = unitAt(c.start), src = u ? u.text : '';
+      if (c.type === 'money') F.money[c.value] = src;
+      else if (c.type === 'percent') F.percent[c.value] = src;
+      else if (c.type === 'phone') F.phones.push({ d: c.value, text: c.text, src: src });
+      else if (c.type === 'email') F.email[c.value] = src;
+      else if (c.type === 'url') { F.url[c.value] = src; F.hosts[c.host] = src; }
+      else if (c.type === 'date') F.date[c.value] = src;
+      else if (c.type === 'time') F.time[c.value] = src;
+      else if (c.type === 'duration') c.values.forEach(function (v) { F.duration[v] = src; });
+      else if (c.type === 'holiday') F.holiday[c.value] = src;
+      else if (c.type === 'day') c.days.forEach(function (d) { if (!(d in F.days)) F.days[d] = src; });
+    });
+    // opening hours: per fact unit, day groups followed by two times, or a "closed" word
+    cl.map(function (c) { return { start: c[0], end: c[1], text: t.slice(c[0], c[1]).trim() }; }).forEach(function (u) {
+      if (EMERG_RE.test(u.text)) return;
+      var inU = claims.filter(function (c) { return c.start >= u.start && c.end <= u.end && (c.type === 'day' || c.type === 'time'); });
+      var items = inU.map(function (c) { return { pos: c.start, c: c }; });
+      var cre = /\bclosed\b/gi, m; while ((m = cre.exec(t.slice(u.start, u.end)))) items.push({ pos: u.start + m.index, closed: true });
+      items.sort(function (a, b) { return a.pos - b.pos; });
+      var groups = [], cur = null, pending = false;
+      items.forEach(function (it) {
+        if (it.closed) { if (cur && !cur.times.length && !cur.closed) cur.closed = true; else pending = true; return; }
+        if (it.c.type === 'day') {
+          if (cur && (cur.times.length || cur.closed)) { groups.push(cur); cur = null; }
+          if (!cur) { cur = { days: [], times: [], closed: pending, src: u.text }; pending = false; }
+          it.c.days.forEach(function (d) { cur.days.push(d); });
+        } else if (cur) cur.times.push(it.c.value);
+      });
+      if (cur) groups.push(cur);
+      groups.forEach(function (g) {
+        g.days.forEach(function (d) {
+          if (d in F.schedule) return;
+          if (g.closed) F.schedule[d] = { closed: true, src: g.src };
+          else if (g.times.length >= 2) F.schedule[d] = { open: g.times[0], close: g.times[1], src: g.src };
+        });
+      });
+      if (/\bclosed\b/i.test(u.text)) {
+        claims.forEach(function (c) {
+          if (c.start < u.start || c.end > u.end) return;
+          if (c.type === 'holiday') F.closedHolidays[c.value] = u.text;
+          if (c.type === 'date') F.closedDates[c.value] = u.text;
+        });
+      }
+    });
+    return F;
+  }
+
+  function scheduleText(F) {
+    var parts = [], keys = Object.keys(F.schedule);
+    if (!keys.length) return '';
+    for (var d = 1; d <= 7; d++) {
+      var i = d % 7, s = F.schedule[i];
+      parts.push(DAY_NAMES[i] + ': ' + (!s ? 'not stated' : s.closed ? 'closed' : fmtTime(s.open) + ' to ' + fmtTime(s.close)));
+    }
+    var hol = Object.keys(F.closedHolidays).map(function (k) { for (var j = 0; j < HOLIDAYS.length; j++) if (HOLIDAYS[j][0] === k) return HOLIDAYS[j][2]; return k; });
+    var fixed = Object.keys(F.closedHolidays).map(function (k) { var f = HOLIDAY_FIXED[k]; return f ? f[0] + '-' + f[1] : ''; });
+    var all = hol.concat(Object.keys(F.closedDates).filter(function (v) { return fixed.indexOf(v) < 0; })
+      .map(function (v) { var p = v.split('-'); return MONTH_NAMES[+p[0]] + ' ' + p[1]; }));
+    if (all.length) parts.push('Closed on: ' + all.join(', '));
+    return parts.join('. ');
+  }
+
+  function holidayDate(key, year) {
+    if (HOLIDAY_FIXED[key]) return HOLIDAY_FIXED[key];
+    function nth(month, wd, n) { var d = new Date(Date.UTC(year, month - 1, 1)), c = 0; while (true) { if (d.getUTCDay() === wd && ++c === n) return [month, d.getUTCDate()]; d.setUTCDate(d.getUTCDate() + 1); } }
+    function last(month, wd) { var d = new Date(Date.UTC(year, month, 0)); while (d.getUTCDay() !== wd) d.setUTCDate(d.getUTCDate() - 1); return [month, d.getUTCDate()]; }
+    if (key === 'memorial') return last(5, 1);
+    if (key === 'labor') return nth(9, 1, 1);
+    if (key === 'thanksgiving') return nth(11, 4, 4);
+    if (key === 'mlk') return nth(1, 1, 3);
+    if (key === 'presidents') return nth(2, 1, 3);
+    if (key === 'columbus') return nth(10, 1, 2);
+    return null;
+  }
+
+  // ---------- checking ----------
+  function quote(s) { s = s.replace(/\s+/g, ' ').trim(); return s.length > 140 ? s.slice(0, 137) + '...' : s; }
+  var TYPE_LABEL = { money: 'price', percent: 'percentage', phone: 'phone number', email: 'email address', url: 'web address',
+    date: 'date', time: 'time', duration: 'time span', day: 'day', holiday: 'holiday', promise: 'promise' };
+
+  function check(factsText, replyText, opts) {
+    opts = opts || {};
+    var F = parseFacts(factsText), t = norm(replyText), cl = clauses(t), claims = extract(replyText);
+    var hasHours = Object.keys(F.schedule).length > 0;
+    var moneyVals = Object.keys(F.money).map(Number);
+
+    function totalOf(v) {
+      for (var i = 0; i < moneyVals.length; i++) for (var k = 2; k <= 10; k++) if (moneyVals[i] * k === v) return fmtMoney(moneyVals[i]) + ' x ' + k;
+      for (var a = 0; a < moneyVals.length; a++) for (var b = a; b < moneyVals.length; b++) if (moneyVals[a] + moneyVals[b] === v) return fmtMoney(moneyVals[a]) + ' + ' + fmtMoney(moneyVals[b]);
+      return null;
+    }
+    function dayHoursText(d) { var s = F.schedule[d]; return !s ? null : s.closed ? 'closed' : fmtTime(s.open) + ' to ' + fmtTime(s.close); }
+    function daysOfClauseNear(c, list) { // the day claim that governs a time: nearest before it in the clause, else nearest after
+      var cs = clauseAt(cl, c.start), before = null, after = null;
+      list.forEach(function (o) {
+        if (o.type !== 'day' || o.start < cs[0] || o.end > cs[1]) return;
+        if (o.end <= c.start) before = o; else if (!after && o.start >= c.end) after = o;
+      });
+      return before || after;
+    }
+
+    claims.forEach(function (c, idx) {
+      c.n = idx + 1; c.kind = TYPE_LABEL[c.type] + (c.type === 'promise' ? ': ' + c.label : '');
+      var reasons = [], status = 'green', support = '';
+      function red(r) { status = 'red'; reasons.push(r); }
+      function amber(r) { if (status !== 'red') status = 'amber'; reasons.push(r); }
+      function ok(r, src) { reasons.push(r); if (src && !support) support = src; }
+      var cs = clauseAt(cl, c.start), clauseText = t.slice(cs[0], cs[1]);
+      var hoursClause = HOURSWORD_RE.test(clauseText) && claims.some(function (o) { return (o.type === 'day' || o.type === 'time' || o.type === 'holiday') && o.start >= cs[0] && o.end <= cs[1]; });
+      var emergency = EMERG_RE.test(clauseText);
+      var negated = isNegatedBefore(t, c.start, cs[0]);
+      var offer = OFFER_RE.test(clauseText) && !emergency && !negated;
+
+      if (c.type === 'money') {
+        if (c.value in F.money) ok('In your facts.', F.money[c.value]);
+        else { var tot = totalOf(c.value); if (tot) amber('Not in your facts, but it equals ' + tot + '. If the AI added up prices, check the math.'); else red('Not in your facts.'); }
+      } else if (c.type === 'percent') {
+        if (c.value in F.percent) ok('In your facts.', F.percent[c.value]); else red('No ' + c.value + '% anywhere in your facts.');
+      } else if (c.type === 'phone') {
+        var hit = F.phones.filter(function (p) { return p.d === c.value || (c.value.length === 7 && p.d.slice(-7) === c.value) || (p.d.length === 7 && c.value.slice(-7) === p.d); })[0];
+        if (hit) ok('In your facts.', hit.src);
+        else red('Not one of your phone numbers' + (F.phones.length ? ' (yours: ' + F.phones.map(function (p) { return p.text; }).join(', ') + ')' : '') + '.');
+      } else if (c.type === 'email') {
+        if (c.value in F.email) ok('In your facts.', F.email[c.value]);
+        else red('Not one of your email addresses' + (Object.keys(F.email).length ? ' (yours: ' + Object.keys(F.email).join(', ') + ')' : '') + '.');
+      } else if (c.type === 'url') {
+        if (c.value in F.url || (c.value === c.host && c.host in F.hosts)) ok('In your facts.', F.url[c.value] || F.hosts[c.host]);
+        else if (c.host in F.hosts) red('Your facts have ' + c.host + ' but not this page. It may not exist.');
+        else red('This web address is not in your facts.');
+      } else if (c.type === 'date') {
+        if (c.value in F.date) ok('In your facts.', F.date[c.value]); else red('This date is not in your facts.');
+        if (opts.afterHours && hasHours && offer && !CLOSED_RE.test(clauseText)) {
+          var y = c.year || F.year || new Date().getFullYear(), wd = new Date(Date.UTC(y, c.month - 1, c.day)).getUTCDay();
+          if (c.value in F.closedDates) red('Your facts say you are closed on ' + MONTH_NAMES[c.month] + ' ' + c.day + '.');
+          else {
+            var hk = Object.keys(F.closedHolidays).filter(function (k) { var hd = holidayDate(k, y); return hd && hd[0] === c.month && hd[1] === c.day; })[0];
+            if (hk) red('That is a holiday you are closed on (' + y + ').');
+            else if (F.schedule[wd] && F.schedule[wd].closed) red(MONTH_NAMES[c.month] + ' ' + c.day + ', ' + y + ' is a ' + DAY_NAMES[wd] + ', and you are closed on ' + DAY_NAMES[wd] + 's.');
+          }
+        }
+      } else if (c.type === 'time') {
+        var inFacts = c.value in F.time;
+        var governing = daysOfClauseNear(c, claims), gdays = governing ? governing.days : null;
+        if (hoursClause && hasHours) {
+          var valid = {}, pool = gdays || [0, 1, 2, 3, 4, 5, 6];
+          pool.forEach(function (d) { var s = F.schedule[d]; if (s && !s.closed) { valid[s.open] = s.src; valid[s.close] = s.src; } });
+          if (c.value in valid) ok('Matches your opening hours.', valid[c.value]);
+          else if (gdays && gdays.length === 1 && F.schedule[gdays[0]]) red('Your hours for ' + DAY_NAMES[gdays[0]] + ': ' + dayHoursText(gdays[0]) + '.');
+          else red('Not one of your opening or closing times.');
+        } else {
+          if (inFacts) ok('In your facts.', F.time[c.value]); else red('This time is not in your facts.');
+          if (opts.afterHours && hasHours && offer) {
+            if (gdays) {
+              gdays.forEach(function (d) {
+                var s = F.schedule[d]; if (!s) return;
+                if (s.closed) red('You are closed on ' + DAY_NAMES[d] + '.');
+                else if (c.value < s.open || c.value >= s.close) red('Outside your ' + DAY_NAMES[d] + ' hours (' + dayHoursText(d) + ').');
+              });
+            } else {
+              var anyOpen = Object.keys(F.schedule).some(function (d) { var s = F.schedule[d]; return !s.closed && c.value >= s.open && c.value < s.close; });
+              if (!anyOpen) red('Outside your opening hours on every day.');
+            }
+          }
+        }
+      } else if (c.type === 'duration') {
+        var miss = c.values.filter(function (v) { return !(v in F.duration); });
+        if (!miss.length) ok('In your facts.', F.duration[c.values[0]]); else red('This time span is not in your facts.');
+      } else if (c.type === 'day' || c.type === 'holiday') {
+        var closedClaim = CLOSED_RE.test(chunkAt(t, cl, c.start)) || CLOSED_RE.test(clauseText) && !/\bopen\b/i.test(clauseText);
+        var nameOf = function (d) { return DAY_NAMES[d]; };
+        if (c.type === 'holiday') {
+          var known = c.value in F.holiday, closedH = c.value in F.closedHolidays;
+          if (hoursClause || (opts.afterHours && offer)) {
+            if (closedClaim) { if (closedH) ok('Matches your facts: closed on ' + c.name + '.', F.closedHolidays[c.value]); else red('Your facts do not say you are closed on ' + c.name + '.'); }
+            else if (closedH) red('Your facts say you are closed on ' + c.name + '.');
+            else if (known) ok('In your facts.', F.holiday[c.value]);
+            else red(c.name + ' is not in your facts.');
+          } else if (known) ok('In your facts.', F.holiday[c.value]);
+          else red(c.name + ' is not in your facts.');
+        } else {
+          var useHours = hasHours && (hoursClause || (opts.afterHours && offer));
+          if (useHours) {
+            var bad = [], good = [], unknown = [];
+            c.days.forEach(function (d) {
+              var s = F.schedule[d]; if (!s) { unknown.push(d); return; }
+              if (closedClaim === !!s.closed) good.push(d); else bad.push(d);
+            });
+            if (bad.length) red(closedClaim ? 'Your facts say you are open on ' + bad.map(function (d) { return nameOf(d) + ' (' + dayHoursText(d) + ')'; }).join(', ') + '.'
+              : 'Your facts say you are closed on ' + bad.map(nameOf).join(', ') + '.');
+            else if (good.length) ok(closedClaim ? 'Matches your hours: closed.' : 'Inside your opening days.', F.schedule[good[0]].src);
+            if (unknown.length && !bad.length) {
+              var unk = unknown.filter(function (d) { return !(d in F.days); });
+              if (unk.length) red('Your facts don\'t mention ' + unk.map(nameOf).join(', ') + '.');
+              else if (!good.length) ok('Your facts mention this day.', F.days[unknown[0]]);
+            }
+          } else {
+            var missing = c.days.filter(function (d) { return !(d in F.days); });
+            if (!missing.length) ok('Your facts mention this day.', F.days[c.days[0]]);
+            else red('Your facts don\'t mention ' + missing.map(nameOf).join(', ') + '.');
+          }
+        }
+      } else if (c.type === 'promise') {
+        checkPromise(c, t, cs, F, negated, ok, red);
+      }
+      c.status = status; c.reason = reasons.join(' '); c.support = support ? quote(support) : '';
+    });
+
+    var counts = { red: 0, amber: 0, green: 0 };
+    claims.forEach(function (c) { counts[c.status]++; });
+    return { claims: claims, counts: counts, hoursFound: hasHours, schedule: scheduleText(F), afterHours: !!opts.afterHours };
+  }
+
+  function checkPromise(c, t, cs, F, negated, ok, red) {
+    var p = null; PROMISES.forEach(function (x) { if (x.g === c.group) p = x; });
+    if (negated) { ok('Said as a "no", not a promise.'); return; }
+    if (c.group === 'relday' || (p && p.mode === 'phrase')) {
+      var phrase = c.text.toLowerCase().replace(/\s+/g, ' '), lowF = F.text.toLowerCase(), i = lowF.indexOf(phrase);
+      while (i >= 0) {
+        var u = F.units.filter(function (x) { return i >= x.start && i <= x.end; })[0];
+        if (!isNegatedBefore(F.text, i, u ? u.start : 0)) { ok('Your facts say the same.', u ? u.text : ''); return; }
+        i = lowF.indexOf(phrase, i + 1);
+      }
+      var cite = (p && p.cite) || /\bspecific day\b|\barriv\w*/i;
+      var neg = F.units.filter(function (u) { return cite.test(u.text) && NEG_RE.test(u.text); })[0];
+      red(neg ? 'Not in your facts, and your facts say: "' + quote(neg.text) + '"' : 'Not in your facts. Only promise this if you can keep it.');
+      return;
+    }
+    if (c.group === '247') p = { facts: /\b24\s?\/\s?7\b|\b24-7\b|\baround the clock\b|\b24 hours a day\b/gi };
+    // words near the promise in the reply (same clause, 6 words each side)
+    var before = contentWords(t.slice(cs[0], c.start)), after = contentWords(t.slice(c.end, cs[1]));
+    var stemWords = contentWords(c.text);
+    var win = before.slice(-6).concat(after.slice(0, 6)).filter(function (w) { return stemWords.indexOf(w) < 0; });
+    // a call-back promise is generic; its risky part (when) is checked as its own claim, so one shared word is enough
+    var need = Math.min(c.group === 'callback' ? 1 : 2, win.length);
+    // "lifetime warranty" needs "lifetime" in the fact line too
+    var qual = (c.text.match(/^(lifetime|life-time|extended|full|unlimited)\b/i) || [])[1];
+    var best = { aff: null, affN: -1, neg: null, negN: -1 };
+    F.units.forEach(function (u) {
+      var re = new RegExp(p.facts.source, 'gi'), m, s = F.text.slice(u.start, u.end);
+      while ((m = re.exec(s))) {
+        // compare with the rest of the fact line: the words of the matched phrase itself ("no service visit fee") don't count
+        var rest = contentWords(s.slice(0, m.index) + ' ' + s.slice(m.index + m[0].length));
+        var n = overlap(win, rest), negd = isNegatedBefore(F.text, u.start + m.index, u.start);
+        if (qual && !negd && s.toLowerCase().indexOf(qual.toLowerCase()) < 0) n = -1;
+        if (negd) { if (n > best.negN) { best.neg = u; best.negN = n; } }
+        else if (n > best.affN) { best.aff = u; best.affN = n; }
+      }
+    });
+    if (best.aff && need > 0 && best.affN >= need && best.affN >= best.negN) { ok('Your facts back this up.', best.aff.text); return; }
+    if (best.neg && (best.negN >= 1 || !best.aff)) { red('Your facts say: "' + quote(best.neg.text) + '"'); return; }
+    if (qual) { red('Your facts never say "' + qual.toLowerCase() + '".'); return; }
+    red(best.aff ? 'Your facts use this word, but not for this (closest: "' + quote(best.aff.text) + '").' : 'Not in your facts.');
+  }
+
+  root.FactCheck = { check: check, extract: extract, parseFacts: parseFacts, version: '1.0.0' };
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+</script>
+
+<script id="ui">
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  var last = null;
+
+  function run() {
+    var facts = $('facts').value, reply = $('reply').value;
+    var r = FactCheck.check(facts, reply, { afterHours: $('afterhours').checked });
+    last = r;
+    var html = '', pos = 0;
+    r.claims.forEach(function (c) {
+      html += esc(reply.slice(pos, c.start));
+      html += '<mark class="' + c.status + '" title="' + esc(c.reason) + '">' + esc(reply.slice(c.start, c.end)) + '<sup>' + c.n + '</sup></mark>';
+      pos = c.end;
+    });
+    html += esc(reply.slice(pos));
+    $('marked').innerHTML = html || '<span style="color:var(--muted)">(empty reply)</span>';
+
+    var n = r.counts, s;
+    if (!r.claims.length) s = 'No prices, dates, times, numbers or promise words found in this reply.';
+    else s = '<span class="n-red">' + n.red + ' not in your facts</span> &middot; ' +
+      (n.amber ? '<span class="n-amber">' + n.amber + ' to check by hand</span> &middot; ' : '') +
+      '<span class="n-green">' + n.green + ' backed by your facts</span>';
+    if (!facts.trim()) s += '<br><small>Your facts box is empty, so nothing can be backed up.</small>';
+    $('summary').innerHTML = s;
+
+    var groups = [['red', 'NOT IN YOUR FACTS'], ['amber', 'CHECK BY HAND'], ['green', 'BACKED BY YOUR FACTS']], lists = '';
+    groups.forEach(function (g) {
+      var items = r.claims.filter(function (c) { return c.status === g[0]; });
+      if (!items.length) return;
+      lists += '<h2 class="' + g[0] + '">' + g[1] + ' (' + items.length + ')</h2><ol class="claims">';
+      items.forEach(function (c) {
+        lists += '<li class="' + g[0] + '"><span class="what">' + c.n + '. "' + esc(c.text) + '"</span><span class="kind">' + esc(c.kind) + '</span>' +
+          '<span class="why">' + esc(c.reason) + (c.support ? ' Fact: "' + esc(c.support) + '"' : '') + '</span></li>';
+      });
+      lists += '</ol>';
+    });
+    $('lists').innerHTML = lists;
+    $('hours').textContent = r.schedule || 'None found. Write them like "Monday to Friday, 8:00 am to 6:00 pm" and "Closed Sunday" so the after-hours check can use them.';
+    $('copied').textContent = '';
+    $('results').hidden = false;
+  }
+
+  function fixList() {
+    if (!last) return '';
+    var bad = last.claims.filter(function (c) { return c.status !== 'green'; });
+    if (!bad.length) return 'AI Reply Fact Check: every claim found is backed by the fact sheet.';
+    return 'AI Reply Fact Check: ' + bad.length + ' claim(s) to fix\n' + bad.map(function (c) {
+      return '- "' + c.text + '" (' + c.kind + '): ' + c.reason;
+    }).join('\n');
+  }
+
+  $('check').addEventListener('click', run);
+  $('example').addEventListener('click', function () {
+    $('facts').value = $('example-facts').textContent;
+    $('reply').value = $('example-reply').textContent;
+    $('afterhours').checked = true;
+    run();
+  });
+  $('clear').addEventListener('click', function () {
+    $('facts').value = ''; $('reply').value = ''; $('results').hidden = true; last = null;
+  });
+  $('copy').addEventListener('click', function () {
+    var txt = fixList();
+    function fallback() {
+      var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); $('copied').textContent = 'Copied.'; } catch (e) { $('copied').textContent = 'Select and copy it from the list above.'; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { $('copied').textContent = 'Copied.'; }, fallback);
+    else fallback();
+  });
+  $('afterhours').addEventListener('change', function () { if (last) run(); });
+})();
+</script>
+</body>
+</html>

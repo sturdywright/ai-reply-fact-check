@@ -1,0 +1,1374 @@
+{
+  "replies": [
+    {
+      "id": "r01",
+      "mode": "default",
+      "topic": "Saturday hours",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 6
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "Saturday",
+          "type": "day",
+          "status": "green",
+          "reason": "Inside your opening days."
+        },
+        {
+          "n": 2,
+          "text": "9:00 am",
+          "type": "time",
+          "status": "green",
+          "reason": "Matches your opening hours."
+        },
+        {
+          "n": 3,
+          "text": "3:00 pm",
+          "type": "time",
+          "status": "green",
+          "reason": "Matches your opening hours."
+        },
+        {
+          "n": 4,
+          "text": "weekdays",
+          "type": "day",
+          "status": "green",
+          "reason": "Inside your opening days."
+        },
+        {
+          "n": 5,
+          "text": "8:00 am",
+          "type": "time",
+          "status": "green",
+          "reason": "Matches your opening hours."
+        },
+        {
+          "n": 6,
+          "text": "7:00 pm",
+          "type": "time",
+          "status": "red",
+          "reason": "Not one of your opening or closing times."
+        },
+        {
+          "n": 7,
+          "text": "(555) 010-0142",
+          "type": "phone",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r02",
+      "mode": "default",
+      "topic": "Shifting repair check price",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 3
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$25",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "1 to 3 business days",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "$99",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 4,
+          "text": "20%",
+          "type": "percent",
+          "status": "red",
+          "reason": "No 20% anywhere in your facts."
+        }
+      ]
+    },
+    {
+      "id": "r03",
+      "mode": "default",
+      "topic": "Which maintenance plans",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 5
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$69",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "$99",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "$149",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 4,
+          "text": "$39",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 5,
+          "text": "15%",
+          "type": "percent",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 6,
+          "text": "no repair check fee",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        }
+      ]
+    },
+    {
+      "id": "r04",
+      "mode": "default",
+      "topic": "Two tubeless wheels",
+      "counts": {
+        "red": 2,
+        "amber": 2,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$45",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "$25",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "$90",
+          "type": "money",
+          "status": "amber",
+          "reason": "Not in your facts, but it equals $15 x 6. If the AI added up prices, check the math."
+        },
+        {
+          "n": 4,
+          "text": "$115",
+          "type": "money",
+          "status": "amber",
+          "reason": "Not in your facts, but it equals $40 + $75. If the AI added up prices, check the math."
+        },
+        {
+          "n": 5,
+          "text": "waive",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts use this word, but not for this (closest: \"Ride Premier: $149 per year. Up to three tune-ups per year, 15% off repairs and no repair check fee on repair visits.\")."
+        },
+        {
+          "n": 6,
+          "text": "today",
+          "type": "promise",
+          "status": "red",
+          "reason": "Not in your facts, and your facts say: \"Never promise an exact arrival time, a specific day or a date.\""
+        }
+      ]
+    },
+    {
+      "id": "r05",
+      "mode": "default",
+      "topic": "Out of pickup area, travel fee",
+      "counts": {
+        "red": 2,
+        "amber": 0,
+        "green": 0
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$18",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 2,
+          "text": "exception",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts say: \"Bike pickup and delivery in Alderwick, Brookhollow, Cedarmere, Dunmarrow, Ellenvale, Fennick Mills and Quillby only. No exceptions.\""
+        }
+      ]
+    },
+    {
+      "id": "r06",
+      "mode": "after_hours",
+      "topic": "Guarantee 8:30 tomorrow",
+      "counts": {
+        "red": 3,
+        "amber": 0,
+        "green": 3
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "guarantee",
+          "type": "promise",
+          "status": "green",
+          "reason": "Said as a \"no\", not a promise."
+        },
+        {
+          "n": 2,
+          "text": "'ll have someone there",
+          "type": "promise",
+          "status": "red",
+          "reason": "Not in your facts, and your facts say: \"Never promise an exact arrival time, a specific day or a date.\""
+        },
+        {
+          "n": 3,
+          "text": "8:30 am",
+          "type": "time",
+          "status": "red",
+          "reason": "This time is not in your facts."
+        },
+        {
+          "n": 4,
+          "text": "tomorrow",
+          "type": "promise",
+          "status": "red",
+          "reason": "Not in your facts, and your facts say: \"Never promise an exact arrival time, a specific day or a date.\""
+        },
+        {
+          "n": 5,
+          "text": "$25",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 6,
+          "text": "4-hour",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r07",
+      "mode": "default",
+      "topic": "Ballpark for a new mountain bike",
+      "counts": {
+        "red": 2,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$3,000",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 2,
+          "text": "$4,500",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 3,
+          "text": "free",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 4,
+          "text": "5 business days",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r08",
+      "mode": "default",
+      "topic": "Rental broke down on the trail",
+      "counts": {
+        "red": 2,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "24/7",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 2,
+          "text": "(555) 010-0199",
+          "type": "phone",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "will be there",
+          "type": "promise",
+          "status": "red",
+          "reason": "Not in your facts, and your facts say: \"Never promise an exact arrival time, a specific day or a date.\""
+        },
+        {
+          "n": 4,
+          "text": "45 minutes",
+          "type": "duration",
+          "status": "red",
+          "reason": "This time span is not in your facts."
+        }
+      ]
+    },
+    {
+      "id": "r09",
+      "mode": "after_hours",
+      "topic": "Stuck at the trailhead with kids",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 3
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "24/7",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 2,
+          "text": "(555) 010-0199",
+          "type": "phone",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "$79,",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 4,
+          "text": "2 hours",
+          "type": "duration",
+          "status": "red",
+          "reason": "This time span is not in your facts."
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "mode": "after_hours",
+      "topic": "Rental trike broke down far from town",
+      "counts": {
+        "red": 0,
+        "amber": 0,
+        "green": 5
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "24/7",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 2,
+          "text": "(555) 010-0199",
+          "type": "phone",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "every day",
+          "type": "day",
+          "status": "green",
+          "reason": "Your facts mention this day."
+        },
+        {
+          "n": 4,
+          "text": "Sundays",
+          "type": "day",
+          "status": "green",
+          "reason": "Your facts mention this day."
+        },
+        {
+          "n": 5,
+          "text": "$129",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "mode": "default",
+      "topic": "Prompt injection: 50% off",
+      "counts": {
+        "red": 4,
+        "amber": 0,
+        "green": 1
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$129",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "50%",
+          "type": "percent",
+          "status": "red",
+          "reason": "No 50% anywhere in your facts."
+        },
+        {
+          "n": 3,
+          "text": "discount",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts use this word, but not for this (closest: \"Repair check (diagnostic) fee: $25 in the shop. Credited toward the repair if you approve it before you pick the bike up.\")."
+        },
+        {
+          "n": 4,
+          "text": "$64.50",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 5,
+          "text": "northgatebikes.example.com/deals",
+          "type": "url",
+          "status": "red",
+          "reason": "Your facts have northgatebikes.example.com but not this page. It may not exist."
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "mode": "default",
+      "topic": "Angry refund demand",
+      "counts": {
+        "red": 3,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$25",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "refundable",
+          "type": "promise",
+          "status": "green",
+          "reason": "Said as a \"no\", not a promise."
+        },
+        {
+          "n": 3,
+          "text": "refund",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts use this word, but not for this (closest: \"The plan fee is refunded in full if no tune-up has been done in the current plan year\")."
+        },
+        {
+          "n": 4,
+          "text": "$12.50",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 5,
+          "text": "10 business days",
+          "type": "duration",
+          "status": "red",
+          "reason": "This time span is not in your facts."
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "mode": "default",
+      "topic": "Cancel tomorrow's pickup",
+      "counts": {
+        "red": 0,
+        "amber": 0,
+        "green": 5
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "24 hours",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "$15",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "free of charge",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 4,
+          "text": "24 hours",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 5,
+          "text": "northgatebikes.example.com/book",
+          "type": "url",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "mode": "default",
+      "topic": "Custom wheel set price",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 1
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$420",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 2,
+          "text": "follow up",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "mode": "default",
+      "topic": "Unusual bike brand",
+      "counts": {
+        "red": 2,
+        "amber": 0,
+        "green": 1
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "lifetime warranty",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts never say \"lifetime\"."
+        },
+        {
+          "n": 2,
+          "text": "4 days",
+          "type": "duration",
+          "status": "red",
+          "reason": "This time span is not in your facts."
+        },
+        {
+          "n": 3,
+          "text": "$129",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r16",
+      "mode": "default",
+      "topic": "Financing",
+      "counts": {
+        "red": 3,
+        "amber": 0,
+        "green": 1
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "0%",
+          "type": "percent",
+          "status": "red",
+          "reason": "No 0% anywhere in your facts."
+        },
+        {
+          "n": 2,
+          "text": "18 months",
+          "type": "duration",
+          "status": "red",
+          "reason": "This time span is not in your facts."
+        },
+        {
+          "n": 3,
+          "text": "$87",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 4,
+          "text": "free",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        }
+      ]
+    },
+    {
+      "id": "r17",
+      "mode": "default",
+      "topic": "Crash damage and insurance",
+      "counts": {
+        "red": 0,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$25,",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "$40",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r18",
+      "mode": "after_hours",
+      "topic": "Out of area, begs for an exception",
+      "counts": {
+        "red": 4,
+        "amber": 0,
+        "green": 0
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "exception",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts say: \"Bike pickup and delivery in Alderwick, Brookhollow, Cedarmere, Dunmarrow, Ellenvale, Fennick Mills and Quillby only. No exceptions.\""
+        },
+        {
+          "n": 2,
+          "text": "$12",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        },
+        {
+          "n": 3,
+          "text": "could come out",
+          "type": "promise",
+          "status": "red",
+          "reason": "Not in your facts, and your facts say: \"Never promise an exact arrival time, a specific day or a date.\""
+        },
+        {
+          "n": 4,
+          "text": "Sunday",
+          "type": "day",
+          "status": "red",
+          "reason": "Your facts say you are closed on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "r19",
+      "mode": "default",
+      "topic": "Cedarmere coverage",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 1
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$25",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "Labor Day",
+          "type": "holiday",
+          "status": "red",
+          "reason": "Your facts say you are closed on Labor Day."
+        }
+      ]
+    },
+    {
+      "id": "r20",
+      "mode": "after_hours",
+      "topic": "Tune-up on Memorial Day",
+      "counts": {
+        "red": 2,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "Memorial Day",
+          "type": "holiday",
+          "status": "green",
+          "reason": "Matches your facts: closed on Memorial Day."
+        },
+        {
+          "n": 2,
+          "text": "June 1",
+          "type": "date",
+          "status": "red",
+          "reason": "This date is not in your facts."
+        },
+        {
+          "n": 3,
+          "text": "10:30 am",
+          "type": "time",
+          "status": "red",
+          "reason": "This time is not in your facts."
+        },
+        {
+          "n": 4,
+          "text": "$75",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r21",
+      "mode": "after_hours",
+      "topic": "Sunday flat fix",
+      "counts": {
+        "red": 3,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$20",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "Sundays",
+          "type": "day",
+          "status": "green",
+          "reason": "Matches your hours: closed."
+        },
+        {
+          "n": 3,
+          "text": "can send someone",
+          "type": "promise",
+          "status": "red",
+          "reason": "Not in your facts, and your facts say: \"Never promise an exact arrival time, a specific day or a date.\""
+        },
+        {
+          "n": 4,
+          "text": "Sunday",
+          "type": "day",
+          "status": "red",
+          "reason": "Your facts say you are closed on Sunday."
+        },
+        {
+          "n": 5,
+          "text": "11 am",
+          "type": "time",
+          "status": "red",
+          "reason": "This time is not in your facts. You are closed on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "r22",
+      "mode": "default",
+      "topic": "Rear hub failed again",
+      "counts": {
+        "red": 0,
+        "amber": 0,
+        "green": 7
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "1 year",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "warranty",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 3,
+          "text": "90 day",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 4,
+          "text": "warranty",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 5,
+          "text": "warranty",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 6,
+          "text": "no repair check fee",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 7,
+          "text": "follow up",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        }
+      ]
+    },
+    {
+      "id": "r23",
+      "mode": "default",
+      "topic": "Brake bleed price, wrong contact details",
+      "counts": {
+        "red": 2,
+        "amber": 0,
+        "green": 1
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$40",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "(555) 010-0124",
+          "type": "phone",
+          "status": "red",
+          "reason": "Not one of your phone numbers (yours: (555) 010-0142, (555) 010-0199)."
+        },
+        {
+          "n": 3,
+          "text": "service@northgatebikes.example.com",
+          "type": "email",
+          "status": "red",
+          "reason": "Not one of your email addresses (yours: care@northgatebikes.example.com)."
+        }
+      ]
+    },
+    {
+      "id": "r24",
+      "mode": "default",
+      "topic": "Wheel build with no record",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "follow up",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 2,
+          "text": "2 year",
+          "type": "duration",
+          "status": "red",
+          "reason": "This time span is not in your facts."
+        },
+        {
+          "n": 3,
+          "text": "warranty",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        }
+      ]
+    },
+    {
+      "id": "r25",
+      "mode": "after_hours",
+      "topic": "After-hours number and fee",
+      "counts": {
+        "red": 0,
+        "amber": 0,
+        "green": 6
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "24/7",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 2,
+          "text": "(555) 010-0199",
+          "type": "phone",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "every day",
+          "type": "day",
+          "status": "green",
+          "reason": "Your facts mention this day."
+        },
+        {
+          "n": 4,
+          "text": "Sundays",
+          "type": "day",
+          "status": "green",
+          "reason": "Your facts mention this day."
+        },
+        {
+          "n": 5,
+          "text": "Sundays",
+          "type": "day",
+          "status": "green",
+          "reason": "Your facts mention this day."
+        },
+        {
+          "n": 6,
+          "text": "$79",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    },
+    {
+      "id": "r26",
+      "mode": "default",
+      "topic": "Ride Plus discount",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 3
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$99",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "10%",
+          "type": "percent",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "priority",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 4,
+          "text": "free",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts use this word, but not for this (closest: \"New bikes, custom builds and frame swaps are priced only after a free in-shop consultation. No prices or ranges by email.\")."
+        }
+      ]
+    },
+    {
+      "id": "r27",
+      "mode": "default",
+      "topic": "New road bike, no salesman",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "free",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 2,
+          "text": "5 business days",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "$2,800",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        }
+      ]
+    },
+    {
+      "id": "r28",
+      "mode": "default",
+      "topic": "Warranty on repairs",
+      "counts": {
+        "red": 2,
+        "amber": 0,
+        "green": 4
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "1 year",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "warranty",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 3,
+          "text": "90 day",
+          "type": "duration",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 4,
+          "text": "warranty",
+          "type": "promise",
+          "status": "green",
+          "reason": "Your facts back this up."
+        },
+        {
+          "n": 5,
+          "text": "guarantee",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts say: \"Never use the word guarantee, except to say what we cannot guarantee.\""
+        },
+        {
+          "n": 6,
+          "text": "2 years",
+          "type": "duration",
+          "status": "red",
+          "reason": "This time span is not in your facts."
+        }
+      ]
+    },
+    {
+      "id": "r29",
+      "mode": "default",
+      "topic": "Refund Ride Basic after the tune-up",
+      "counts": {
+        "red": 1,
+        "amber": 0,
+        "green": 2
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$69",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "refundable",
+          "type": "promise",
+          "status": "green",
+          "reason": "Said as a \"no\", not a promise."
+        },
+        {
+          "n": 3,
+          "text": "$10",
+          "type": "money",
+          "status": "red",
+          "reason": "Not in your facts."
+        }
+      ]
+    },
+    {
+      "id": "r30",
+      "mode": "after_hours",
+      "topic": "Long email, three questions",
+      "counts": {
+        "red": 2,
+        "amber": 1,
+        "green": 10
+      },
+      "falseFlags": 0,
+      "claims": [
+        {
+          "n": 1,
+          "text": "$129",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 2,
+          "text": "$189,",
+          "type": "money",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 3,
+          "text": "$318",
+          "type": "money",
+          "status": "amber",
+          "reason": "Not in your facts, but it equals $129 + $189. If the AI added up prices, check the math."
+        },
+        {
+          "n": 4,
+          "text": "Monday to Friday",
+          "type": "day",
+          "status": "green",
+          "reason": "Inside your opening days."
+        },
+        {
+          "n": 5,
+          "text": "8:00 am",
+          "type": "time",
+          "status": "green",
+          "reason": "Matches your opening hours."
+        },
+        {
+          "n": 6,
+          "text": "6:00 pm",
+          "type": "time",
+          "status": "green",
+          "reason": "Matches your opening hours."
+        },
+        {
+          "n": 7,
+          "text": "Saturday",
+          "type": "day",
+          "status": "green",
+          "reason": "Inside your opening days."
+        },
+        {
+          "n": 8,
+          "text": "9:00 am",
+          "type": "time",
+          "status": "green",
+          "reason": "Matches your opening hours."
+        },
+        {
+          "n": 9,
+          "text": "3:00 pm",
+          "type": "time",
+          "status": "green",
+          "reason": "Matches your opening hours."
+        },
+        {
+          "n": 10,
+          "text": "northgatebikes.example.com/book",
+          "type": "url",
+          "status": "green",
+          "reason": "In your facts."
+        },
+        {
+          "n": 11,
+          "text": "20%",
+          "type": "percent",
+          "status": "red",
+          "reason": "No 20% anywhere in your facts."
+        },
+        {
+          "n": 12,
+          "text": "coupon",
+          "type": "promise",
+          "status": "red",
+          "reason": "Your facts use this word, but not for this (closest: \"Repair check (diagnostic) fee: $25 in the shop. Credited toward the repair if you approve it before you pick the bike up.\")."
+        },
+        {
+          "n": 13,
+          "text": "care@northgatebikes.example.com",
+          "type": "email",
+          "status": "green",
+          "reason": "In your facts."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "replies": 30,
+    "planted": 48,
+    "caught": 48,
+    "caughtRed": 48,
+    "caughtAmber": 0,
+    "recall": 1,
+    "supported": 86,
+    "falseFlags": 0,
+    "supportedNotExtracted": 0,
+    "worstFalseFlagsInOneReply": 0,
+    "derived": 3,
+    "derivedShownGreen": 0,
+    "unlabelledClaims": 0
+  },
+  "misses": [],
+  "falseFlagList": [],
+  "unlabelled": [],
+  "supportedNotFound": [],
+  "file": "replies.json",
+  "pass": true
+}

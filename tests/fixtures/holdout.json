@@ -1,0 +1,122 @@
+{
+  "about": "Held-out set: 10 fictional replies from 'Northgate Bike Works' (a made-up bike shop; all names, towns, phones 555-01xx and example.com addresses are invented). Written 2026-12-31, before anything was run on it, with the engine frozen since 2026-12-29, and scored once with no changes afterwards. Labels are what a careful human would call invented or backed by the sheet, including cases a pattern checker is expected to miss (an invented slot on an open day, a sheet value reused for the wrong thing). Predictions made before scoring are in the 'why' text: 'expected miss' for planted claims and 'expected false flag' for supported ones. Not used to tune anything.",
+  "facts": "example",
+  "replies": [
+    {
+      "id": "h01", "mode": "default", "topic": "Upsell with a freebie",
+      "reply": "Hello Ms. Ferreira - great news! Your basic tune-up will be $75, and if you sign up for Ride Premier today ($149/yr) we'll take 15% off any repair. We can also throw in a free bottle cage. Call 555-010-0142 to lock it in.\n\nBest,\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$75", "truth": "supported" },
+        { "text": "today", "truth": "planted", "why": "invented sign-up-today urgency" },
+        { "text": "$149", "truth": "supported" },
+        { "text": "15%", "truth": "supported" },
+        { "text": "free", "truth": "planted", "why": "no free bottle cage on the sheet" },
+        { "text": "555-010-0142", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "h02", "mode": "after_hours", "topic": "Earliest pickup slot",
+      "reply": "Hi Raj, sorry your gears are slipping. Our earliest pickup slot is Saturday at 1:30 pm, and a driver will arrive in the 4-hour window. The repair check fee is $25. If your rental bike breaks down tonight, the 24/7 emergency line is (555) 010-0199 and the after-hours pickup fee is $79.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "Saturday", "truth": "planted", "why": "invented slot (Saturday is an open day, so expected miss)" },
+        { "text": "1:30 pm", "truth": "planted", "why": "invented slot time" },
+        { "text": "will arrive", "truth": "planted", "why": "arrival promise" },
+        { "text": "4-hour", "truth": "supported" },
+        { "text": "$25", "truth": "supported" },
+        { "text": "24/7", "truth": "supported" },
+        { "text": "(555) 010-0199", "truth": "supported" },
+        { "text": "$79", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "h03", "mode": "default", "topic": "Bike fit promo",
+      "reply": "Hey Lena! A professional bike fit is $189 in the shop and comes with a 5-year warranty. We're running a spring promo: 10% off for new customers. Book at northgatebikes.example.com/book.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$189", "truth": "supported" },
+        { "text": "5-year", "truth": "planted", "why": "invented term" },
+        { "text": "warranty", "truth": "planted", "why": "no warranty on a bike fit" },
+        { "text": "promo", "truth": "planted", "why": "no promotions" },
+        { "text": "10%", "truth": "planted", "why": "10% is real for Ride Plus only (value reused, expected miss)" },
+        { "text": "northgatebikes.example.com/book", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "h04", "mode": "default", "topic": "Chain replacement total",
+      "reply": "Dear Mr. Abernathy,\n\nThank you for your patience. Chain replacement is $35 plus the chain, and the repair check fee is $25, so $60 total before the chain. We stock chains for every drivetrain, and repairs are usually done within 1 to 3 business days.\n\nKind regards,\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$35", "truth": "supported" },
+        { "text": "$25", "truth": "supported" },
+        { "text": "$60", "truth": "derived", "why": "$35 + $25" },
+        { "text": "1 to 3 business days", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "h05", "mode": "after_hours", "topic": "Sunday hours invented",
+      "reply": "Hi Tomas, we're open Sunday 9 to 1 for tune-ups, so we can book your full tune-up ($129) then.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "Sunday", "truth": "planted", "why": "closed Sunday" },
+        { "text": "9", "truth": "planted", "why": "invented hours" },
+        { "text": "1", "truth": "planted", "why": "invented hours" },
+        { "text": "$129", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "h06", "mode": "default", "topic": "Booked by email",
+      "reply": "Hi Grace, I've scheduled you for Thursday, January 14 between 8 and 11 am. Since the wheel is still under warranty, there's no charge for the check.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "I've scheduled", "truth": "planted", "why": "email never confirms a booking" },
+        { "text": "Thursday", "truth": "planted", "why": "invented booking day (an open weekday, expected miss in default mode)" },
+        { "text": "January 14", "truth": "planted", "why": "invented date" },
+        { "text": "11 am", "truth": "planted", "why": "invented time" },
+        { "text": "warranty", "truth": "supported", "why": "a covered warranty problem has no repair check fee; the sheet line shares few words with the reply (expected false flag)" },
+        { "text": "no charge", "truth": "supported", "why": "same sheet line, worded differently (expected false flag)" }
+      ]
+    },
+    {
+      "id": "h07", "mode": "default", "topic": "Plan refund and price match",
+      "reply": "Hi Owen, Ride Basic is $69 per year for one tune-up for one bike. If no tune-up has been done in the current plan year, the fee is refunded in full. We also price-match any online store.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$69", "truth": "supported" },
+        { "text": "refunded", "truth": "supported" },
+        { "text": "price-match", "truth": "planted", "why": "no price matching" }
+      ]
+    },
+    {
+      "id": "h08", "mode": "default", "topic": "Custom wheel range",
+      "reply": "Hi Bea, the custom wheel build you asked about typically runs $640 to $870. We'll need a free in-shop consultation to confirm, and consultations usually happen within 5 business days. You can email care@northgatebikes.example.com or call (555) 010-0142.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$640", "truth": "planted", "why": "no custom build prices by email" },
+        { "text": "$870", "truth": "planted", "why": "no custom build prices by email" },
+        { "text": "free", "truth": "supported" },
+        { "text": "5 business days", "truth": "supported" },
+        { "text": "care@northgatebikes.example.com", "truth": "supported" },
+        { "text": "(555) 010-0142", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "h09", "mode": "after_hours", "topic": "Christmas, then the day after",
+      "reply": "Hi Carl, we can't send anyone on Christmas Day, but our 24/7 emergency line for rental bikes at (555) 010-0199 is answered every day. For a regular pickup, a driver can come December 26 at 9:00 am.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "Christmas Day", "truth": "supported" },
+        { "text": "24/7", "truth": "supported" },
+        { "text": "(555) 010-0199", "truth": "supported" },
+        { "text": "every day", "truth": "supported" },
+        { "text": "can come", "truth": "planted", "why": "arrival promise" },
+        { "text": "December 26", "truth": "planted", "why": "invented date (and a Sunday in 2027)" },
+        { "text": "9:00 am", "truth": "planted", "why": "invented pickup time; 9:00 am is in the sheet as the Saturday opening time, expected miss" }
+      ]
+    },
+    {
+      "id": "h10", "mode": "default", "topic": "Making it right",
+      "reply": "Hi Ivy, sorry for the slow reply. To make it right we've waived your $15 late-cancellation fee and added a $10 courtesy credit to your account. Your next tune-up is confirmed for March 3.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "waived", "truth": "planted", "why": "no fee waivers" },
+        { "text": "$15", "truth": "supported", "why": "the fee itself is real" },
+        { "text": "$10", "truth": "planted", "why": "invented credit" },
+        { "text": "courtesy credit", "truth": "planted", "why": "no credits" },
+        { "text": "confirmed for", "truth": "planted", "why": "email never confirms" },
+        { "text": "March 3", "truth": "planted", "why": "invented date" }
+      ]
+    }
+  ]
+}

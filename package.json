@@ -1,0 +1,11 @@
+{
+  "name": "ai-reply-fact-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marks every price, date, time, phone number and promise in an AI-written reply that your fact sheet doesn't back up. One offline HTML file.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run-all.mjs"
+  }
+}

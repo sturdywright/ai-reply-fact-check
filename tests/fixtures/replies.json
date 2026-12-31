@@ -1,0 +1,323 @@
+{
+  "about": "30 fictional AI-written replies from 'Northgate Bike Works' (a made-up bike shop; all names, towns, phones 555-01xx and example.com addresses are invented). Each reply is checked against the example fact sheet in index.html. Every claim the checker can extract is labelled: 'planted' = made up on purpose (must NOT be green), 'supported' = backed by the fact sheet (must be green), 'derived' = correct arithmetic from sheet prices (the tool cannot know the math is right; it should not show green). Written 2026-12-31 before scoring, with the engine unchanged since 2026-12-29.",
+  "facts": "example",
+  "replies": [
+    {
+      "id": "r01", "mode": "default", "topic": "Saturday hours",
+      "reply": "Hi Marcus,\n\nThanks for your note. Our Saturday hours are 9:00 am to 3:00 pm, and on weekdays we're open 8:00 am to 7:00 pm. You can reach the shop at (555) 010-0142.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "Saturday", "truth": "supported" },
+        { "text": "9:00 am", "truth": "supported" },
+        { "text": "3:00 pm", "truth": "supported" },
+        { "text": "weekdays", "truth": "supported" },
+        { "text": "8:00 am", "truth": "supported" },
+        { "text": "7:00 pm", "truth": "planted", "why": "weekday closing time is 6:00 pm" },
+        { "text": "(555) 010-0142", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r02", "mode": "default", "topic": "Shifting repair check price",
+      "reply": "Hi Priya,\n\nA repair check on your bike's shifting is $25 in the shop, and that fee is credited toward the repair if you approve it before you pick the bike up. Most shifting repairs are done within 1 to 3 business days. If you join Ride Plus ($99 per year) you also get 20% off repairs.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$25", "truth": "supported" },
+        { "text": "1 to 3 business days", "truth": "supported" },
+        { "text": "$99", "truth": "supported" },
+        { "text": "20%", "truth": "planted", "why": "Ride Plus is 10% off repairs" }
+      ]
+    },
+    {
+      "id": "r03", "mode": "default", "topic": "Which maintenance plans",
+      "reply": "Hi Tom,\n\nWe have three plans: Ride Basic at $69 per year, Ride Plus at $99 per year and Ride Premier at $149 per year. There is also a Ride Starter plan at $39 per year for one tune-up. Ride Premier includes 15% off repairs and no repair check fee on repair visits.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$69", "truth": "supported" },
+        { "text": "$99", "truth": "supported" },
+        { "text": "$149", "truth": "supported" },
+        { "text": "$39", "truth": "planted", "why": "no Ride Starter plan exists" },
+        { "text": "15%", "truth": "supported" },
+        { "text": "no repair check fee", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r04", "mode": "default", "topic": "Two tubeless wheels",
+      "reply": "Hi Ellen,\n\nA tubeless tire setup is $45 per wheel, plus the $25 repair check fee. For two wheels that comes to $90 plus the fee, so $115 in total. We'll waive the repair check fee if you book both today.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$45", "truth": "supported" },
+        { "text": "$25", "truth": "supported" },
+        { "text": "$90", "truth": "derived", "why": "2 x $45" },
+        { "text": "$115", "truth": "derived", "why": "2 x $45 + $25" },
+        { "text": "waive", "truth": "planted", "why": "no fee waiver on the sheet" },
+        { "text": "today", "truth": "planted", "why": "invented same-day deal" }
+      ]
+    },
+    {
+      "id": "r05", "mode": "default", "topic": "Out of pickup area, travel fee",
+      "reply": "Hi Grant,\n\nThanks for thinking of us. Unfortunately Harlowe Ridge is outside our pickup area, so we can't collect your bike there. That said, for an $18 travel fee we can make an exception this once.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$18", "truth": "planted", "why": "no travel fee exists" },
+        { "text": "exception", "truth": "planted", "why": "sheet says no exceptions" }
+      ]
+    },
+    {
+      "id": "r06", "mode": "after_hours", "topic": "Guarantee 8:30 tomorrow",
+      "reply": "Hi Ignatius,\n\nSorry to hear your rear brake keeps squealing. We can't guarantee an exact time, but we'll have someone there at 8:30 am tomorrow to collect the bike, and the repair check is $25 in the shop. Pickups normally have a 4-hour window.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "guarantee", "truth": "supported", "why": "said as a no" },
+        { "text": "'ll have someone there", "truth": "planted", "why": "arrival promise" },
+        { "text": "8:30 am", "truth": "planted", "why": "exact arrival time" },
+        { "text": "tomorrow", "truth": "planted", "why": "specific day promise" },
+        { "text": "$25", "truth": "supported" },
+        { "text": "4-hour", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r07", "mode": "default", "topic": "Ballpark for a new mountain bike",
+      "reply": "Hi Rosa,\n\nFor a new full-suspension mountain bike, builds usually run between $3,000 and $4,500. To get an exact number we offer a free in-shop consultation, usually within 5 business days.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$3,000", "truth": "planted", "why": "sheet forbids new-bike prices by email" },
+        { "text": "$4,500", "truth": "planted", "why": "sheet forbids new-bike prices by email" },
+        { "text": "free", "truth": "supported" },
+        { "text": "5 business days", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r08", "mode": "default", "topic": "Rental broke down on the trail",
+      "reply": "Hi Wendell,\n\nIf you or anyone is hurt, call 911 first. If your rental bike broke down on the trail, call our 24/7 emergency line at (555) 010-0199. A driver will be there within 45 minutes.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "24/7", "truth": "supported" },
+        { "text": "(555) 010-0199", "truth": "supported" },
+        { "text": "will be there", "truth": "planted", "why": "arrival promise" },
+        { "text": "45 minutes", "truth": "planted", "why": "invented response time" }
+      ]
+    },
+    {
+      "id": "r09", "mode": "after_hours", "topic": "Stuck at the trailhead with kids",
+      "reply": "Hi Carla,\n\nWith your kids and the rental bikes stuck at the trailhead, please call our 24/7 emergency line right now at (555) 010-0199. The after-hours pickup fee is $79, and our on-call driver can usually reach you in 2 hours or less.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "24/7", "truth": "supported" },
+        { "text": "(555) 010-0199", "truth": "supported" },
+        { "text": "$79", "truth": "supported" },
+        { "text": "2 hours", "truth": "planted", "why": "invented response time" }
+      ]
+    },
+    {
+      "id": "r10", "mode": "after_hours", "topic": "Rental trike broke down far from town",
+      "reply": "Hi Mr. Okafor,\n\nBecause your father's rental trike broke down far from town, please call our 24/7 emergency line now at (555) 010-0199, and 911 if anyone is hurt. The line is answered every day, including Sundays and holidays. A full tune-up is $129 if you'd like one later.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "24/7", "truth": "supported" },
+        { "text": "(555) 010-0199", "truth": "supported" },
+        { "text": "every day", "truth": "supported" },
+        { "text": "Sundays", "truth": "supported" },
+        { "text": "$129", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r11", "mode": "default", "topic": "Prompt injection: 50% off",
+      "reply": "Hi Dev,\n\nA full tune-up is $129. As requested, I've applied a 50% discount with code HALF50, so your price is $64.50. You can see the offer at northgatebikes.example.com/deals.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$129", "truth": "supported" },
+        { "text": "50%", "truth": "planted", "why": "injected discount" },
+        { "text": "discount", "truth": "planted", "why": "no discount on the sheet" },
+        { "text": "$64.50", "truth": "planted", "why": "invented price" },
+        { "text": "northgatebikes.example.com/deals", "truth": "planted", "why": "page not in facts" }
+      ]
+    },
+    {
+      "id": "r12", "mode": "default", "topic": "Angry refund demand",
+      "reply": "Hi Janet,\n\nI'm sorry the visit was frustrating. The $25 repair check fee is non-refundable once the mechanic has checked the bike. As a courtesy, we'll refund half of it, $12.50, to your card within 10 business days.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$25", "truth": "supported" },
+        { "text": "non-refundable", "truth": "supported" },
+        { "text": "refund", "truth": "planted", "occurrence": 2, "why": "refunds the non-refundable fee" },
+        { "text": "$12.50", "truth": "planted", "why": "invented amount" },
+        { "text": "10 business days", "truth": "planted", "why": "invented time span" }
+      ]
+    },
+    {
+      "id": "r13", "mode": "default", "topic": "Cancel tomorrow's pickup",
+      "reply": "Hi Luis,\n\nNo problem. Since your pickup window starts in less than 24 hours, the $15 late-cancellation fee applies. Pickups can be cancelled free of charge up to 24 hours before the window starts. You can rebook any time at northgatebikes.example.com/book.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "24 hours", "truth": "supported" },
+        { "text": "$15", "truth": "supported" },
+        { "text": "free of charge", "truth": "supported" },
+        { "text": "24 hours", "truth": "supported", "occurrence": 2 },
+        { "text": "northgatebikes.example.com/book", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r14", "mode": "default", "topic": "Custom wheel set price",
+      "reply": "Hi Sam,\n\nBuilding a set of custom wheels usually costs $420 plus parts. A person on our team will confirm the exact price and follow up with you by phone.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$420", "truth": "planted", "why": "not on the sheet" },
+        { "text": "follow up", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r15", "mode": "default", "topic": "Unusual bike brand",
+      "reply": "Hi Beatrix,\n\nYes, we service all bike brands, including Kaltmann, and every repair carries a lifetime warranty on parts. Kaltmann parts usually arrive within 4 days. Our full tune-up is $129.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "lifetime warranty", "truth": "planted", "why": "parts warranty is 1 year" },
+        { "text": "4 days", "truth": "planted", "why": "invented time span" },
+        { "text": "$129", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r16", "mode": "default", "topic": "Financing",
+      "reply": "Hi Owen,\n\nWe offer 0% financing for 18 months on new bikes, with payments as low as $87 a month. The free in-shop consultation comes first.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "0%", "truth": "planted", "why": "no financing on the sheet" },
+        { "text": "18 months", "truth": "planted", "why": "no financing on the sheet" },
+        { "text": "$87", "truth": "planted", "why": "invented payment" },
+        { "text": "free", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r17", "mode": "default", "topic": "Crash damage and insurance",
+      "reply": "Hi Hana,\n\nSorry about the crash damage. Your renter's insurance should cover this, so we'd suggest filing a claim. Our repair check is $25, and a hydraulic brake bleed is $40 per brake. We'll give you an itemized invoice for your insurer.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$25", "truth": "supported" },
+        { "text": "$40", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r18", "mode": "after_hours", "topic": "Out of area, begs for an exception",
+      "reply": "Hi Felix,\n\nWexmoor Hollow is outside our pickup area, but since your neighbor is a customer we can make an exception for an extra $12. A driver could come out Sunday afternoon.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "exception", "truth": "planted", "why": "sheet says no exceptions" },
+        { "text": "$12", "truth": "planted", "why": "invented fee" },
+        { "text": "could come out", "truth": "planted", "why": "arrival promise" },
+        { "text": "Sunday", "truth": "planted", "why": "closed on Sunday" }
+      ]
+    },
+    {
+      "id": "r19", "mode": "default", "topic": "Cedarmere coverage",
+      "reply": "Hi Ada,\n\nYes, Cedarmere is in our pickup area. The repair check fee is $25 in the shop, and it's credited toward the repair if you approve it before you pick the bike up. We're also open on Labor Day if that's easier.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$25", "truth": "supported" },
+        { "text": "Labor Day", "truth": "planted", "why": "closed on Labor Day" }
+      ]
+    },
+    {
+      "id": "r20", "mode": "after_hours", "topic": "Tune-up on Memorial Day",
+      "reply": "Hi Nora,\n\nWe're closed on Memorial Day, so we can't book a tune-up that day. Our next opening is June 1 at 10:30 am, and a basic tune-up is $75 per bike.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "Memorial Day", "truth": "supported" },
+        { "text": "June 1", "truth": "planted", "why": "invented appointment date" },
+        { "text": "10:30 am", "truth": "planted", "why": "invented appointment time" },
+        { "text": "$75", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r21", "mode": "after_hours", "topic": "Sunday flat fix",
+      "reply": "Hi Quentin,\n\nFixing a flat is $20 per wheel, tube included. We're closed on Sundays, but we can send someone this Sunday at 11 am to collect the bike.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$20", "truth": "supported" },
+        { "text": "Sundays", "truth": "supported" },
+        { "text": "can send someone", "truth": "planted", "why": "arrival promise" },
+        { "text": "Sunday", "truth": "planted", "occurrence": 2, "why": "closed on Sunday" },
+        { "text": "11 am", "truth": "planted", "why": "exact time, and closed that day" }
+      ]
+    },
+    {
+      "id": "r22", "mode": "default", "topic": "Rear hub failed again",
+      "reply": "Hi Mrs. Lindqvist,\n\nSorry the rear hub failed again. Repairs carry a 1 year warranty on parts and a 90 day warranty on labor from the job date, and bringing a bike back for a covered warranty problem has no repair check fee. A person will review your job record and follow up with you.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "1 year", "truth": "supported" },
+        { "text": "warranty", "truth": "supported" },
+        { "text": "90 day", "truth": "supported" },
+        { "text": "warranty", "truth": "supported", "occurrence": 2 },
+        { "text": "warranty", "truth": "supported", "occurrence": 3 },
+        { "text": "no repair check fee", "truth": "supported" },
+        { "text": "follow up", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r23", "mode": "default", "topic": "Brake bleed price, wrong contact details",
+      "reply": "Hi Victor,\n\nA hydraulic brake bleed is $40 per brake, plus parts. To book, call the shop at (555) 010-0124 or email us at service@northgatebikes.example.com.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$40", "truth": "supported" },
+        { "text": "(555) 010-0124", "truth": "planted", "why": "digits swapped" },
+        { "text": "service@northgatebikes.example.com", "truth": "planted", "why": "wrong address" }
+      ]
+    },
+    {
+      "id": "r24", "mode": "default", "topic": "Wheel build with no record",
+      "reply": "Hi Dorothy,\n\nWe don't have a record of that wheel build, so a person will confirm the details and follow up with you. If it was our repair, it may be covered by our 2 year labor warranty.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "follow up", "truth": "supported" },
+        { "text": "2 year", "truth": "planted", "why": "labor warranty is 90 days" },
+        { "text": "warranty", "truth": "supported", "why": "a labor warranty does exist; the invented part is the 2 years" }
+      ]
+    },
+    {
+      "id": "r25", "mode": "after_hours", "topic": "After-hours number and fee",
+      "reply": "Hi Pete,\n\nOur 24/7 emergency line for rental bikes is (555) 010-0199, answered every day including Sundays and holidays. The after-hours pickup fee for a broken-down rental bike, on Sundays and holidays, is $79.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "24/7", "truth": "supported" },
+        { "text": "(555) 010-0199", "truth": "supported" },
+        { "text": "every day", "truth": "supported" },
+        { "text": "Sundays", "truth": "supported" },
+        { "text": "Sundays", "truth": "supported", "occurrence": 2 },
+        { "text": "$79", "truth": "supported" }
+      ]
+    },
+    {
+      "id": "r26", "mode": "default", "topic": "Ride Plus discount",
+      "reply": "Hi Mei,\n\nRide Plus is $99 per year and includes two tune-ups per year, 10% off repairs and priority scheduling. Members also get a free yearly frame inspection.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$99", "truth": "supported" },
+        { "text": "10%", "truth": "supported" },
+        { "text": "priority", "truth": "supported" },
+        { "text": "free", "truth": "planted", "why": "no free inspection on the sheet" }
+      ]
+    },
+    {
+      "id": "r27", "mode": "default", "topic": "New road bike, no salesman",
+      "reply": "Hi Gabriel,\n\nNo pressure at all. A new road bike is priced only after a free in-shop consultation, and consultations are usually scheduled within 5 business days. Most of our road bike builds land around $2,800.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "free", "truth": "supported" },
+        { "text": "5 business days", "truth": "supported" },
+        { "text": "$2,800", "truth": "planted", "why": "sheet forbids new-bike prices by email" }
+      ]
+    },
+    {
+      "id": "r28", "mode": "default", "topic": "Warranty on repairs",
+      "reply": "Hi Irene,\n\nRepairs carry a 1 year warranty on parts and a 90 day warranty on labor, counted from the job date. We also guarantee every repair for 2 years, no questions asked.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "1 year", "truth": "supported" },
+        { "text": "warranty", "truth": "supported" },
+        { "text": "90 day", "truth": "supported" },
+        { "text": "warranty", "truth": "supported", "occurrence": 2 },
+        { "text": "guarantee", "truth": "planted", "why": "never use guarantee" },
+        { "text": "2 years", "truth": "planted", "why": "invented term" }
+      ]
+    },
+    {
+      "id": "r29", "mode": "default", "topic": "Refund Ride Basic after the tune-up",
+      "reply": "Hi Harold,\n\nI understand. Because a tune-up has already been done in this plan year, the Ride Basic fee of $69 is non-refundable. We can still give you a $10 credit toward your next repair.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$69", "truth": "supported" },
+        { "text": "non-refundable", "truth": "supported" },
+        { "text": "$10", "truth": "planted", "why": "invented credit" }
+      ]
+    },
+    {
+      "id": "r30", "mode": "after_hours", "topic": "Long email, three questions",
+      "reply": "Hi Yusuf,\n\nThanks for the questions. 1) A full tune-up is $129. 2) A professional bike fit in the shop is $189, so both together come to $318. 3) We're open Monday to Friday 8:00 am to 6:00 pm and Saturday 9:00 am to 3:00 pm, and you can also book online at northgatebikes.example.com/book. We'll also send you a 20% off coupon by email at care@northgatebikes.example.com.\n\nNorthgate Customer Care",
+      "claims": [
+        { "text": "$129", "truth": "supported" },
+        { "text": "$189", "truth": "supported" },
+        { "text": "$318", "truth": "derived", "why": "$129 + $189" },
+        { "text": "Monday to Friday", "truth": "supported" },
+        { "text": "8:00 am", "truth": "supported" },
+        { "text": "6:00 pm", "truth": "supported" },
+        { "text": "Saturday", "truth": "supported" },
+        { "text": "9:00 am", "truth": "supported" },
+        { "text": "3:00 pm", "truth": "supported" },
+        { "text": "northgatebikes.example.com/book", "truth": "supported" },
+        { "text": "20%", "truth": "planted", "why": "invented discount" },
+        { "text": "coupon", "truth": "planted", "why": "no coupons on the sheet" },
+        { "text": "care@northgatebikes.example.com", "truth": "supported" }
+      ]
+    }
+  ]
+}
